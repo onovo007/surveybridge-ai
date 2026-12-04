@@ -1,5 +1,15 @@
 # SSA/publication extension build report
 
+## Release recheck 4 December 2026
+
+PR #1 was refreshed through GitHub: open, ready for review, mergeable, with no submitted reviews or inline review threads. Its existing head `7fd979f5c76d1696447012051757ce8bd4cb4d41` retains a successful nine-job PR matrix. These are existing remote runs, not new executions on 4 December.
+
+The current development environment passed all **59 tests in 21.67s**, including local stdio MCP integration. Initial restricted attempts were interrupted after a failure/stall; the complete run with subprocess access passed without application changes. The default system Python lacks development dependencies, so checks use `.venv/Scripts/python.exe`. Ruff, formatting (50 files), skill synchronization, dependency consistency and diff whitespace checks passed. Fresh isolated source/wheel builds succeeded in `dist/release-check-2026-12-04/`, preserving prior distributions.
+
+The offline scientific audit again reconstructed 126 source projects, 837 regional observations and the original 78 observations, verifying 16 regional output hashes, 24 original output hashes and 25 archived source-code hashes. All three unrestricted regional comparison blocks remain. Fresh official PR166 retrieval returned `OFFICIAL_PDF_VERIFIED_NO_ESTIMATES_EXTRACTED`, with the same PDF hash `6917a48ddb5ff5054818e8089d7a5b77e0d2e41f0869fe81e0c7a2ae6e1bee87`. Catalog July 2026 and cover June 2026 remain distinct. This does not refresh every country's catalog or repeat native agent-host sign-in tests.
+
+Fixed an outdated installation-guide statement that described CI as inactive. Added [researcher acceptance exercises and response form](RESEARCHER_ACCEPTANCE.md), including the original ten-external-tester, full first-user installation and three-example requirements. No independent acceptance, merge or final release is claimed. The separate RAG/domain review reports remain local and are excluded from this publication update.
+
 ## Release checks 2 November 2026
 
 The internal scientific integrity and methods review is complete for the scoped discovery/extraction workflow. All 837 regional observations and the original 78 observations reconstruct from archived sources. CSV values, nulls and identities agree with JSON; all 16 regional output hashes, 24 beta output hashes and 25 archived source-code hashes are verified. The archive's source-code hashes are checked against commit `4db6edf`, not rewritten to describe newer code. One current code file differs because of the checkpoint robustness fix below. The original bundles remain unchanged. See [scientific review](SCIENTIFIC_RELEASE_REVIEW.md) and the new evidence under `examples/verification/release-2026-11-02/`.

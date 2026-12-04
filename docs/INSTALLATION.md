@@ -12,7 +12,7 @@ Clone [onovo007/surveybridge-ai](https://github.com/onovo007/surveybridge-ai) fo
 python -m pip install "git+https://github.com/onovo007/surveybridge-ai.git@v0.1.0-beta.1"
 ```
 
-Alternatively download the wheel from the [beta release](https://github.com/onovo007/surveybridge-ai/releases/tag/v0.1.0-beta.1) and install it with pip. No PyPI release is claimed. The CI workflow is supplied as an inactive template pending GitHub workflow permission; see [activation steps](../ci/README.md).
+Alternatively download the wheel from the [beta release](https://github.com/onovo007/surveybridge-ai/releases/tag/v0.1.0-beta.1) and install it with pip. No PyPI release is claimed. The SSA/publication branch has an active nine-job GitHub Actions workflow covering Windows, macOS and Linux with Python 3.11–3.13; see [CI documentation](../ci/README.md). The beta tag preserves its historical contents.
 
 ## Windows PowerShell
 
