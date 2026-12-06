@@ -1,0 +1,22 @@
+{
+  "tool_count": 15,
+  "checks": [
+    {
+      "tool": "surveybridge_recover_report_ocr",
+      "status": "ok",
+      "source_hashes": [
+        "f75ec0b780b340a755c93a9eb9fcc225848cce413dfa738c1dc5599c8c250cf5"
+      ],
+      "scope": "Offline cached official sources, not a fresh network request"
+    },
+    {
+      "tool": "surveybridge_get_reviewed_report_estimates",
+      "status": "ok",
+      "source_hashes": [
+        "6917a48ddb5ff5054818e8089d7a5b77e0d2e41f0869fe81e0c7a2ae6e1bee87",
+        "ed635c370daab95c728190fcf30accfb341e68bcb2190412336cd2fda381aeac"
+      ],
+      "scope": "Offline cached official sources, not a fresh network request"
+    }
+  ]
+}

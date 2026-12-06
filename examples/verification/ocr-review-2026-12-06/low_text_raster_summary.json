@@ -1,0 +1,2230 @@
+{
+  "counts": {
+    "uniform_white_at_72dpi_not_proof_of_source_absence": 3164,
+    "visible_content_requires_review": 2052
+  },
+  "scientific_review_complete": false,
+  "scope": "Raster visibility at 72 DPI for all pages with fewer than 30 stripped native-text characters; not table recognition or proof of absent data",
+  "reports": [
+    {
+      "report_id": "FR164",
+      "source_sha256": "a6d85e4216c7213e409f22f4d12995044c78da19310feaf55ed068cef6aac88b",
+      "counts": {}
+    },
+    {
+      "report_id": "FR23",
+      "source_sha256": "a370d1a23d207605410f3ec5c806507d529db9ae7cfe34006c8493978353b8ea",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 1,
+        "visible_content_requires_review": 6
+      }
+    },
+    {
+      "report_id": "FR206",
+      "source_sha256": "39ebfacb36e38922077a09acdaf4328a4d09493d63fb4e36bd8e5a32fa6eea99",
+      "counts": {
+        "visible_content_requires_review": 1,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 1
+      }
+    },
+    {
+      "report_id": "SPA11",
+      "source_sha256": "9e5e7fbfcae422a25224a8185254269423665d30557060a98b466ab1ce604680",
+      "counts": {
+        "visible_content_requires_review": 7,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 3
+      }
+    },
+    {
+      "report_id": "MIS43",
+      "source_sha256": "f2c0a5fbbc329f080a8eeb6e539dd61a92ecefab581a8406b86890d729f51770",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 11,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR61",
+      "source_sha256": "a3d53c74e3c7bafb04219bf460027c80b65858f68d2038cc026e4740c0f2aa6f",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 9,
+        "visible_content_requires_review": 8
+      }
+    },
+    {
+      "report_id": "SPA8",
+      "source_sha256": "893a97b2b608c269330d8935aacdb0eef694d9b8c822aee48c5d488a7abc8fae",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 18
+      }
+    },
+    {
+      "report_id": "FR376",
+      "source_sha256": "912305ebf6e0988d55c382a8e32100932b1c59027e06d33d51ca175c51305256",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 18,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR243",
+      "source_sha256": "a567bc6a71a9af5e97342c8b81cfeb4315b82988f9bc09b48e658bc800b6d36c",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 15,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR38",
+      "source_sha256": "a6739639e18f22045039965666edd911190471ed9e995d874c08d2ddccc6a158",
+      "counts": {
+        "visible_content_requires_review": 16
+      }
+    },
+    {
+      "report_id": "MIS31",
+      "source_sha256": "4aaf17446a1e01c7b9b713294d344bdb5857316f1b87df08b32f2b7bbeaf8708",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 13,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR59",
+      "source_sha256": "6aebaaac9f2edf88780f52c668024df7eff4fc0245ea2086a066f20190cd654e",
+      "counts": {
+        "visible_content_requires_review": 16,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 4
+      }
+    },
+    {
+      "report_id": "MIS38",
+      "source_sha256": "97eb60e3ebc6ed308c31c4743a65bc8d44500181985505eb86dc03fecbd37db0",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 9,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "MIS14",
+      "source_sha256": "f3b1622ccba2fc6713033c4ee3632907ffa3ace7d9b840193442725b3404b92e",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 9,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "MIS44",
+      "source_sha256": "b5c3cb13c5e351f29c4292c15e19381762d2ea9371211ed0a84d75e4e7d06d13",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 10,
+        "visible_content_requires_review": 6
+      }
+    },
+    {
+      "report_id": "FR102",
+      "source_sha256": "b5f009fc46dc92eb4417bdde862719e5cbba969c2409d9cea4c34c4f7d20f2fa",
+      "counts": {
+        "visible_content_requires_review": 5
+      }
+    },
+    {
+      "report_id": "FR359",
+      "source_sha256": "9872523c3512b49b5514b9e44d3dc21a2a4b3451cad142530bdbcbfafdb6807b",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 16,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR276",
+      "source_sha256": "9b666006fa495b7bb190e3e23f4ca21323ed407adc94e6da9ed6203304cdd8ee",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 15,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR21",
+      "source_sha256": "3e1d3fcffd20d190d767641d51197e1c490958a035947d3e9850c4b6ada87a60",
+      "counts": {
+        "visible_content_requires_review": 13,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 3
+      }
+    },
+    {
+      "report_id": "FR226",
+      "source_sha256": "3493f264b2eadc88aba8703517ff8d10d75defb11fde29f6da9e73378c722c67",
+      "counts": {
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "MIS8",
+      "source_sha256": "06b08e892670a648d3d6e6b9e54e36b1791f4a35620a33a43e432b58cbf83e9c",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 6,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "AIS11",
+      "source_sha256": "f865ce2500a08044dd1f766966253fa56e267428c950cbdeb85ea99d14d3847a",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 18,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "MIS23",
+      "source_sha256": "e59c418220b414d7914b56985d7edd3d896bf067ed4f06d20ada30616dab1db8",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 8
+      }
+    },
+    {
+      "report_id": "FR396",
+      "source_sha256": "ade5f638dd8b8c34f1480ee4741d769fe4f9b5d06c5032ccc6c92bcfc7901bb6",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 20,
+        "visible_content_requires_review": 4
+      }
+    },
+    {
+      "report_id": "MIS16",
+      "source_sha256": "423b73adf34593e5fba655336c0295dd5e2bb8f96fa74a82bef891ff9e0a92fb",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 9,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR314",
+      "source_sha256": "755f919470e22d32ee01bccc4aa9ecc5c16ca27a43f6e20c979ce890e9db1cca",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 6
+      }
+    },
+    {
+      "report_id": "FR270",
+      "source_sha256": "c65b4cb6835ef14d2893cc54b33f149b5b22316704d6b81c42b937e33d62ac21",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 16,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR51",
+      "source_sha256": "83fe21836052c63d54b84299673c78d13f284b892a9fa9cc655b46169c821f9d",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 14,
+        "visible_content_requires_review": 5
+      }
+    },
+    {
+      "report_id": "FR221",
+      "source_sha256": "590529a989a5a163e1946819348bd5366736bb2198ce4dd41b58f7703a1b12b5",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 13,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "MIS34",
+      "source_sha256": "7e7cea594588a47cb02aece80814f50d6ffcbc1a7098cc2be56adfe74a5cd1d9",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 10,
+        "visible_content_requires_review": 4
+      }
+    },
+    {
+      "report_id": "FR125",
+      "source_sha256": "ccf17debe3fdc8aa22f044b55e2ac776a3ab256863d563bc7079db6acf3aaf82",
+      "counts": {
+        "visible_content_requires_review": 7
+      }
+    },
+    {
+      "report_id": "FR262",
+      "source_sha256": "1da6f55e8a8da82699492bae21bb856c2f7598534dfb33c4fa4987e2f5575adf",
+      "counts": {
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR225",
+      "source_sha256": "24de189f9456dccfe761162c1e9a343f433a067e16d31360b43d8bd92d80eb67",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 22
+      }
+    },
+    {
+      "report_id": "FR197",
+      "source_sha256": "df0411e5f73d7aad8056c852e1a74f7fc8511a4fe7b905a8cd1901fbc3b96ee2",
+      "counts": {
+        "visible_content_requires_review": 6
+      }
+    },
+    {
+      "report_id": "SPA30",
+      "source_sha256": "44d99746545908750d15c964ab8254b7e2957f8e454943649f550daf0c5bd0ee",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 11,
+        "visible_content_requires_review": 10
+      }
+    },
+    {
+      "report_id": "FR330",
+      "source_sha256": "bffb824e0610a9984e83067e30e15d8bfcc2eb8d690afca449aad82308177833",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 9,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "SPA4",
+      "source_sha256": "74f02b66d0e54e62282c36d5ee0e9d955c11c7cd9a888758c1c938223540d706",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 5
+      }
+    },
+    {
+      "report_id": "MIS18",
+      "source_sha256": "62847c37057ce0795515ff229beb791cbd073d444059c411967061a3a3d7e898",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 7,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "MIS36",
+      "source_sha256": "bec35d2dcfb4536b531384c599a604f183a39976297eca3cf2d7906ced395339",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 11,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR80",
+      "source_sha256": "9cd2509f26d3f3a3d3652ea968012d48338f53fe0c06f17d2810f74f5589efef",
+      "counts": {
+        "visible_content_requires_review": 9,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 12
+      }
+    },
+    {
+      "report_id": "SPA22",
+      "source_sha256": "47ffb420d68fc19e71eca71e9a81f9a204875932f2309418dd2ccfa29d17c1aa",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 24,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR380",
+      "source_sha256": "202dd70451a0bd1d782ddcd104201770e7b17cd25de2719b2191035d2e770111",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 14,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR363",
+      "source_sha256": "3113f2037230577eaf11cc2985b4e01a0fb94f64711e11f96bca4d605f358651",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 17,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR340",
+      "source_sha256": "70c45a5ec9f7d1f4bf3ddf84ac4e4506476816025b40d7db76cddcf88ddf4648",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 11,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR304",
+      "source_sha256": "5d3bf13cd6342ea12d68f2dd5b39ef7030acfc6154614c20683a1e71b0cc1298",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 18,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "MIS45",
+      "source_sha256": "60757e68282400e87afeb580a96822b16842f7bd585e265b6665af66409585b8",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 14,
+        "visible_content_requires_review": 10
+      }
+    },
+    {
+      "report_id": "FR300",
+      "source_sha256": "ab55281cba9e290bfca3bb74503b0c5ee7ba33f41b5f5a4ca72a2515e6427f61",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 15
+      }
+    },
+    {
+      "report_id": "MIS13",
+      "source_sha256": "8bb615cd633799ad80ed05306d9fa978e6007179ed93ea458512e8c096f229a8",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 5,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "SPA26",
+      "source_sha256": "e64d7410c5e9c04bbe345d7f763ef05fb8d32a930f946fa763c9e49cfe3ecdc1",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 8
+      }
+    },
+    {
+      "report_id": "FR208",
+      "source_sha256": "64f13c789b82c6d685b329ef17d4b4e906394133592002cc47932f56d96b4e9c",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 4,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR196",
+      "source_sha256": "b71fcba78742619afce770195c6abbdfc6d610c3e312cbbc21470ff7f0d0f9a8",
+      "counts": {
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR229",
+      "source_sha256": "4b87bf1cfbc879c8c3fbad8e522b577cc91c93566389ad06fbc4b7aa976e5cca",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 13
+      }
+    },
+    {
+      "report_id": "FR97",
+      "source_sha256": "dd823bba518b05e1619f081048f60f017feeb9ed5038771ef50053d92e2bf4e9",
+      "counts": {
+        "visible_content_requires_review": 81
+      }
+    },
+    {
+      "report_id": "FR110",
+      "source_sha256": "d6e6bb2cb817dda70d5ffddfc80ae21833e2026c7209cad737121dc8cfd6811c",
+      "counts": {
+        "visible_content_requires_review": 14
+      }
+    },
+    {
+      "report_id": "MIS6",
+      "source_sha256": "56909e84948333fb802930e1ce1844125b97b628a06be1a5df69aac4d3c9a6ab",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 9,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR211",
+      "source_sha256": "d24c96f4e643c7bdb947f021720176a3dfd139bca1699a3bea900125ea35db63",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 18,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR317",
+      "source_sha256": "9b6bdf3b9e124a5c4b58605bfd01c1b9599f59835ffee327db06e4975f16b01a",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 19,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR335",
+      "source_sha256": "88776968b45c1b3644bb988ebca20b41cd996397bb719ded18e57a1511924cc2",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 22,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR83",
+      "source_sha256": "50432c9186c1e2636e4b458ccd8cce5c38716d55e67740960e2cc1317f3c9a6b",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 18,
+        "visible_content_requires_review": 7
+      }
+    },
+    {
+      "report_id": "FR398",
+      "source_sha256": "67bf038b8ed31dce0dc40431df942ff6d9d9b5e093141acf5f19ac4d950d7ba3",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 22,
+        "visible_content_requires_review": 4
+      }
+    },
+    {
+      "report_id": "MIS1",
+      "source_sha256": "5ab275e670af1c1fd21ddbf6fb201b1aa87f8c24205fa06e2e95c329dcc86413",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 8,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR41",
+      "source_sha256": "c181abe2e01d6b9c92502772537b92a4fef1863e7c559c6fa8e81dccf39251c2",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 6,
+        "visible_content_requires_review": 9
+      }
+    },
+    {
+      "report_id": "SPA25",
+      "source_sha256": "159b1e109aec8b4f8d54f27deb7bf6992a9359110625f7c035b3f72b502d1262",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 8
+      }
+    },
+    {
+      "report_id": "MIS9",
+      "source_sha256": "33f471aea4fec4fa04fe4d080f4e06a53be349d60b2897cdf1b7d0c7b64f9011",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 11,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR327",
+      "source_sha256": "6a146921877c4b3328c36a84c3f1e252b6247f664c62bb6bc7ff3a749655aadb",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 17,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR93",
+      "source_sha256": "0ed47d96135e1b2961f3f5f8be2a8ff3432f410e84e30f2cf14f4242cebca836",
+      "counts": {
+        "visible_content_requires_review": 14
+      }
+    },
+    {
+      "report_id": "FR151",
+      "source_sha256": "8b6537f56bbbcf447721838b0d54b8c6f69f15e9cc0ef42d2ae51e7ef5d8e51c",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 4
+      }
+    },
+    {
+      "report_id": "FR217",
+      "source_sha256": "ae71e2b0e66240e3824a5b6dc5f632e9d664b0ef2807ba20f894ae1d9a6e54bd",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 10
+      }
+    },
+    {
+      "report_id": "FR131",
+      "source_sha256": "73e30e2d6034de621120d21071019eb2417b1fc5eba80894fd6919dd86640581",
+      "counts": {
+        "visible_content_requires_review": 16
+      }
+    },
+    {
+      "report_id": "FR301",
+      "source_sha256": "84a37f5e470a02a8f099d83f70243719efc65cd8d0fa0ded0b3a9f4a94d6f7b5",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 16,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR358",
+      "source_sha256": "4ccfe276f31dacf258bf48e805c3eda2e1405738ae67f61b55fb411266fa5d3c",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 19,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR54",
+      "source_sha256": "a5d07dc957a6db853e7a990beb7b2599ea8803beadf037c6365ecd7093d647eb",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 17,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "MIS4",
+      "source_sha256": "3c18a6cc734711471ab475fda4df213d5a2445b32d34d1aafa5be4f4e1aade2a",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 13
+      }
+    },
+    {
+      "report_id": "FR02",
+      "source_sha256": "130563edd9c189ca2df27b62c230031ec5136860e145f765f74bb4a837772d3a",
+      "counts": {
+        "visible_content_requires_review": 88
+      }
+    },
+    {
+      "report_id": "AIS2",
+      "source_sha256": "10b3df44d4827504f360267d3a42c937557b37f12a44d0007a82f6ff12c449e6",
+      "counts": {
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR175",
+      "source_sha256": "1a6027ef3986460aa9e6c15e9997cf9fa309f9c24482c01115fe8f809fae4e08",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 2,
+        "visible_content_requires_review": 4
+      }
+    },
+    {
+      "report_id": "MIS35",
+      "source_sha256": "2c2fb77d71c79545d7ec6cdb8b38da0c5a74a4047df19d6b00c13b8f4a717bfa",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 11,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "AIS5",
+      "source_sha256": "6530d7a39ae4d725d4e59e7c1dfdf07c2fd434b6396b068a7ed3303682804bd1",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 2
+      }
+    },
+    {
+      "report_id": "FR55",
+      "source_sha256": "1316e11e709a7d3e76bb1a390aba1c993e73fe148a700639aa962faaafc31fc6",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 13,
+        "visible_content_requires_review": 6
+      }
+    },
+    {
+      "report_id": "FR140",
+      "source_sha256": "e2335e97b0527f55b66f5aad1c23860b6ecee741d9923adc8d3545287b7d4512",
+      "counts": {
+        "visible_content_requires_review": 3,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 1
+      }
+    },
+    {
+      "report_id": "FR154",
+      "source_sha256": "5e5ce4bdecab94f05ce830c3760e2bda6123077188ebf486ba16e8b136432d32",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 1
+      }
+    },
+    {
+      "report_id": "FR233",
+      "source_sha256": "f8f46f76d2b89741dc5509ac01cce601d7bbf9f0083ebaa34b72591f0e6ce4cd",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 14,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR67",
+      "source_sha256": "64f033aa9ba65573a32febdc233526b4d96ad2f123e5086a5215d6b28bf03893",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 17,
+        "visible_content_requires_review": 4
+      }
+    },
+    {
+      "report_id": "FR321",
+      "source_sha256": "b70d1197d2e51684b5559d99c92efd3b40cadefe2dab651c465c0a8ba98ae323",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 21,
+        "visible_content_requires_review": 4
+      }
+    },
+    {
+      "report_id": "FR378",
+      "source_sha256": "5d0908ac304bc0da1af8e1bc206d9251c03a487be51cf2f1a9ebc07f26d2f736",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 14,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR179",
+      "source_sha256": "a716f7c74e3ca92c8f96b1ded067f1bec95ddce51bd8af08d3d77a329443adc1",
+      "counts": {
+        "visible_content_requires_review": 2,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 13
+      }
+    },
+    {
+      "report_id": "FR69",
+      "source_sha256": "4667c44f74c505400f59b88a694a5f03ac6be132d0aeaeff4739ee8b8cf2931a",
+      "counts": {
+        "visible_content_requires_review": 10,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 7
+      }
+    },
+    {
+      "report_id": "MIS21",
+      "source_sha256": "561a526d8dd76cec5d1d5e7c844cf1a9f3bcb260dc3ccb7d8e7e3ef4b83504af",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 9,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "SPA20",
+      "source_sha256": "af771da07b7b893a27389eb1968b92e6e66498dd75f4e75384af6331e14803d1",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 27
+      }
+    },
+    {
+      "report_id": "FR258",
+      "source_sha256": "ed09b619251feee3be34ddec392dc234933867b2e57f9f487a787208b8ece654",
+      "counts": {
+        "visible_content_requires_review": 97,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 11
+      }
+    },
+    {
+      "report_id": "FR266",
+      "source_sha256": "78078f2ab0d4bb7c3b78ecf9ffa9c09b4c9bdb4739387de8a71009755005e80b",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 15,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR395",
+      "source_sha256": "a64e7f6d5dbdff17cb371e2e320de985a142137d6d86b7bcb85b5e1cb019a16e",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 20,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR74",
+      "source_sha256": "4575ad4c7fdc5b6203fdec4d347d54c8a32bafb332fe215c75347110bf7957ad",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 20,
+        "visible_content_requires_review": 5
+      }
+    },
+    {
+      "report_id": "FR148",
+      "source_sha256": "b9cbc6944328da2cb5e0facfaf4aa6dfb546d947f7f953ec65cb694514c1c817",
+      "counts": {
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR307",
+      "source_sha256": "10d2c821b0f13d15f2300bd64a5d4c9973a18f263ce217242ef31bc69e2a7c75",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 15,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR112",
+      "source_sha256": "0d1e1219c9ba55b16a63ca073dc72be52e7f01f7fe6b6c1f314c243e89461ad8",
+      "counts": {
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "MIS20",
+      "source_sha256": "d9c9681dc5f8775a9b5ed7de55eac76cd2c9a0eb659197f681459c08d8a5bb3e",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 8,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR152",
+      "source_sha256": "cf33396fc3ecd323d6725984c17975a41ddf26d86b74ca6526ac67ff83dc4734",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 5,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "SPA32",
+      "source_sha256": "05c15300e333c07570ef75dd77c494d01761a588acb5a6a718098e780770f9e9",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 14,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR389",
+      "source_sha256": "d3ed7b80e092dd4f154b26ac7b786a74ec4889ee0100de9da0174cdbf52b6b9f",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 19,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR332",
+      "source_sha256": "123bc3bc66db331f33cd48007547b05a5ab7341b4ec8d3fdf043c033e9897c70",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 11,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR34",
+      "source_sha256": "1ebe4c90211d780346bf2d9bc4682eb16d5c7a0ef0fe731fa1e995a037fb8d65",
+      "counts": {
+        "visible_content_requires_review": 12
+      }
+    },
+    {
+      "report_id": "FR137",
+      "source_sha256": "3c219bddc70f2f42694329d5992381ee3b65d395d1de74c88dc7bbab23f5da9f",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 6
+      }
+    },
+    {
+      "report_id": "FR133",
+      "source_sha256": "83c2bf8a736254dd3b0cec8066478e059fad5d42b449d045253307c26ec8a963",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 6,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR291",
+      "source_sha256": "0098c64d138d869a55e8352fc85a62972663920f1eadf8a7bf0ae21bbd5dbe88",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 13,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR101",
+      "source_sha256": "f75ec0b780b340a755c93a9eb9fcc225848cce413dfa738c1dc5599c8c250cf5",
+      "counts": {
+        "visible_content_requires_review": 312
+      }
+    },
+    {
+      "report_id": "MIS25",
+      "source_sha256": "0cb2227c128810c518e11c6d5ffaada1c39666836592d436faf5b3ae9eb5cf3a",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 7,
+        "visible_content_requires_review": 41
+      }
+    },
+    {
+      "report_id": "FR387",
+      "source_sha256": "c3ec15d8465f180de757ce6b02b030228533dd1ea16f4eec74cf6bfb6aad91ef",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 14,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR298",
+      "source_sha256": "abb390c328842179481efe66eb825295720e8fff63f2d7122c1bc8a376593db9",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 14,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR115",
+      "source_sha256": "83141ab0207f2c8ff6448ef307dc1237caa12dda46ea2806b7fcbdac2a05ecd3",
+      "counts": {
+        "visible_content_requires_review": 20
+      }
+    },
+    {
+      "report_id": "FR278",
+      "source_sha256": "e0c20a0c5868c71dfbb76f9a88758c2ac7883e0643c90a9e8dbd30b893269546",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 15,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "SPA13",
+      "source_sha256": "71cc3cace260eb1ba99a58d10c8d8f4d958a07a810aa3a13b4c2fa8f46558111",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 31
+      }
+    },
+    {
+      "report_id": "FR85",
+      "source_sha256": "9c2b2459301eaded0d4ba06aa2d619112c80e5e23e86d4e42db77ecba5f19d89",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 10,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR44",
+      "source_sha256": "b0dadcbe7582ba3eb5bcc2d574bf0f9933be24b57702ee1f6815acca9cd3392d",
+      "counts": {
+        "visible_content_requires_review": 5,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 16
+      }
+    },
+    {
+      "report_id": "FR116",
+      "source_sha256": "ddbf16dddfee98223177efd33e10bdcae334a31357d8e03aebb5bdb6a5164605",
+      "counts": {
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR254",
+      "source_sha256": "03e9200c16113f657021519f6155b427b071af2c0f8d91bb681609109e481b98",
+      "counts": {
+        "visible_content_requires_review": 2,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 18
+      }
+    },
+    {
+      "report_id": "FR7",
+      "source_sha256": "11ffa9697262f208cc4c264c44fbe70c9a807faa404faafc4e3d3de78d1ea189",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 15,
+        "visible_content_requires_review": 7
+      }
+    },
+    {
+      "report_id": "SPA21",
+      "source_sha256": "8bb7efe5b92dbde0577bc47005c6f4d09d8c20e900adb76ebb5eeef6aa71fa54",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 4,
+        "visible_content_requires_review": 5
+      }
+    },
+    {
+      "report_id": "PR166",
+      "source_sha256": "6917a48ddb5ff5054818e8089d7a5b77e0d2e41f0869fe81e0c7a2ae6e1bee87",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 1
+      }
+    },
+    {
+      "report_id": "FR92",
+      "source_sha256": "d52ec03526460da7a2479e6164a818a9af0e9a02af5113f1a9bd1e9d37fd9511",
+      "counts": {
+        "visible_content_requires_review": 10
+      }
+    },
+    {
+      "report_id": "FR362",
+      "source_sha256": "431010570dbc654aadc634b01c4d0ac9b66bf78da743cca8331a9dfa79b5a10e",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 17,
+        "visible_content_requires_review": 4
+      }
+    },
+    {
+      "report_id": "FR186",
+      "source_sha256": "5a9fd9e902c8116cf7b7b6ca80c2fcb1b754a66029964c767b4519ecb69dac05",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 17,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR129",
+      "source_sha256": "431d15185db07bee53983b559f07484b1c1dfaae6e90e3275158fd269d29f46c",
+      "counts": {
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR361",
+      "source_sha256": "345c1a55c80bac3fb049402c59882972425a9c558a0f270519dc34f6ef1f56ab",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 15,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR79",
+      "source_sha256": "b0b89cd41ac7652c12345d2f28a605ed1b0d5048ce1cd61cdf95c2a13efe7b21",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 18,
+        "visible_content_requires_review": 4
+      }
+    },
+    {
+      "report_id": "FR288",
+      "source_sha256": "9f038e2af7ec502f975462cf66f1a2e72abb58a916d554cd5f9d48f327a812dd",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 10,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR320",
+      "source_sha256": "72429fb04367e55f32b6a5a3bef23f8bbb5e5c2c60bc7f410dfa3de037b90e1a",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 13
+      }
+    },
+    {
+      "report_id": "FR370",
+      "source_sha256": "f85ad9814654973189b675a64fb931eaf28a6b419268f2b5c607ed6675c5f6fa",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 21,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR385",
+      "source_sha256": "789d0beded436b7e048cd4153189cb397e1e232d3a76435c5ac17588236f51e8",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 18,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "MIS24",
+      "source_sha256": "5d19c999c03245aeac244e41f7df13dff064dd03b755ef7a4abfaf1c762a9b7d",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 13,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR113",
+      "source_sha256": "237ead9acfe7ec0e2089900dac35eb6cf93d1c7e53810026a8776c63562c3120",
+      "counts": {
+        "visible_content_requires_review": 60
+      }
+    },
+    {
+      "report_id": "FR66",
+      "source_sha256": "45526311955fffa4f4dbdfa6828fdc0af2945ce4616ac9a08ee62b43d24f8f7b",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 19,
+        "visible_content_requires_review": 28
+      }
+    },
+    {
+      "report_id": "MIS22",
+      "source_sha256": "79195f22a8901ec80be419d6b42c5c61000348c0b19f143d97ab436c8adddac4",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 20,
+        "visible_content_requires_review": 7
+      }
+    },
+    {
+      "report_id": "FR293",
+      "source_sha256": "c6bb9bd0cb2aef2fee62804e208e9d5187700b18e51ebc140902f5c04f0f6dd8",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 13,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "MIS32",
+      "source_sha256": "5d60fa91298018b61a08083df5bf7a88f43633c60ed1fd7da200150fc39d8e6f",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 8,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR194",
+      "source_sha256": "754ed04a517fc5014b65b52bc6b9b1433fcb01246b864d6903b81407a82eebc2",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 18,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR400",
+      "source_sha256": "6ed6646d5904d6a6e45156b16e6ad25ccb2a361019e081ba68b3b368c51ae59f",
+      "counts": {
+        "visible_content_requires_review": 3,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 13
+      }
+    },
+    {
+      "report_id": "FR402",
+      "source_sha256": "761a407a17d92b51a75254cacd09222be6b6b6ce6bf41bf5971f185457549878",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 12,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR247",
+      "source_sha256": "ccedf941e6dd851f16dec647b1b7c81a2df184fcc6c2782f40a2b5dee3aa4479",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 16,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR127",
+      "source_sha256": "0e94c61b83ca9891d84d89cccfae0644b1d10e366a412d758fc821d51d539675",
+      "counts": {
+        "visible_content_requires_review": 4
+      }
+    },
+    {
+      "report_id": "FR368",
+      "source_sha256": "1ccbc8296c28cd9e267281c22646faf12b60d56776e224bbf4f48d3437f671fb",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 7,
+        "visible_content_requires_review": 5
+      }
+    },
+    {
+      "report_id": "FR272",
+      "source_sha256": "ed855d1fbc9651c2e3f1c1047f37d196dd5404a9d7e0050c0a2ba3e2ac5c436f",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 17
+      }
+    },
+    {
+      "report_id": "FR49",
+      "source_sha256": "fc76c0f3cc398cce0e8f31a0d68a4956b7f3e0ec4be187940832ead02e95b39a",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 18,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR193",
+      "source_sha256": "866351ac65af5970d279cc97c72ffae045857588b8ed139d4c4d68689bb19963",
+      "counts": {
+        "visible_content_requires_review": 4,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 1
+      }
+    },
+    {
+      "report_id": "FR89",
+      "source_sha256": "1afbf47f15a76b9420dc85dd7fc1cebefe53a16c3b02a4caa69785ecf0c6d8ac",
+      "counts": {
+        "visible_content_requires_review": 5,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 17
+      }
+    },
+    {
+      "report_id": "AIS12",
+      "source_sha256": "6829326c0778d901e3a388c2cb0ce092bcbe399febf738ce3a8283b39b67cdef",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 19,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR182",
+      "source_sha256": "8b262e74ea5e5282ce989b02e5a2eca38a6f258db792235a45cdd7109dfb6c47",
+      "counts": {
+        "visible_content_requires_review": 2,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 3
+      }
+    },
+    {
+      "report_id": "SPA1",
+      "source_sha256": "607c55abb4e084c3355066fda54be3ad979597009ad6f4475a9eaa466a1c7745",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 6,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR393",
+      "source_sha256": "140ff9e46c898c886c4cc146b71244f75b6036689a9253b7d8e121dd67539d04",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 19
+      }
+    },
+    {
+      "report_id": "FR183",
+      "source_sha256": "4f9ca76067633bbad0f1ca544382c6411ada15548fca7d5887e20817d3e9a169",
+      "counts": {
+        "visible_content_requires_review": 3,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 12
+      }
+    },
+    {
+      "report_id": "FR277",
+      "source_sha256": "ab797d76720735367ba80d7605e8b4d6783245a5de3465477537f0e2e511ad95",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 22,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR161",
+      "source_sha256": "06bca5fb37f3a219a98503ecebd5cfa82944633ff18d3d5c78bc1a5fa02a6dd1",
+      "counts": {
+        "visible_content_requires_review": 9
+      }
+    },
+    {
+      "report_id": "FR309",
+      "source_sha256": "5bf847e2b445610a3d759235474d8aef85ef1af0d1a44d9f1e00e1167e5bee8f",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 18,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR180",
+      "source_sha256": "90c0a26d5a71ac233f57ff2c6fed53987b3a116dd8dbd51849760d04646696ad",
+      "counts": {
+        "visible_content_requires_review": 2,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 18
+      }
+    },
+    {
+      "report_id": "FR45",
+      "source_sha256": "6cad4b4ac0fd80d2aa7bd0dd61510ec02395338d5e6b9ca09cd9a5a42de9404b",
+      "counts": {
+        "visible_content_requires_review": 7,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 14
+      }
+    },
+    {
+      "report_id": "FR394",
+      "source_sha256": "28ebe4a51e8405dbd80f0133e7f7646613be305073a428cff50d52bca0a44186",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 19
+      }
+    },
+    {
+      "report_id": "FR365",
+      "source_sha256": "72b722adce3f7157fc2f34ff471390ba50a79f7fb6022a4786554e7ba97c46e7",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 21,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR201",
+      "source_sha256": "1593c59bd9d3dbe829cb386253b21a9730465234de5a7e19f534d7642f0b812d",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 18
+      }
+    },
+    {
+      "report_id": "MIS46",
+      "source_sha256": "c11a51992d6e96e6b98bffa41ac718b95927e133bf052e16bf1706929244edf2",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 13,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR158",
+      "source_sha256": "f04ac56f775bfd66ae0408284291b79eff63086791ba070437367f9c34547f1b",
+      "counts": {
+        "visible_content_requires_review": 2,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 1
+      }
+    },
+    {
+      "report_id": "FR350",
+      "source_sha256": "b16170e42e03427927b2f1b857a654f4b4e38531c47bdd7f44e64804d19b269b",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 28,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR173",
+      "source_sha256": "71103bd997e9459c337e3317cd84c4435d5c7bcdcdb3792df5beb023f3c9f6a1",
+      "counts": {
+        "visible_content_requires_review": 4,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 1
+      }
+    },
+    {
+      "report_id": "FR333",
+      "source_sha256": "c6ac6ec7686940576f732056d96d28721b9675548c4153cc5b453754f325a0cd",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 14,
+        "visible_content_requires_review": 4
+      }
+    },
+    {
+      "report_id": "FR227",
+      "source_sha256": "63ed508ea3dae7caa174f92461da74c9796d6e1833717464d15b98bf8ef2a007",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 17
+      }
+    },
+    {
+      "report_id": "FR285",
+      "source_sha256": "5d95b8a0398e6c61e21594684288987c0ade4bd69686abfda63db041e2da3d2b",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 11
+      }
+    },
+    {
+      "report_id": "FR170",
+      "source_sha256": "6ec87354895ffc96c5f347853d8372fc02adf570415ba4eb4826488afe1213ea",
+      "counts": {
+        "visible_content_requires_review": 1,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 3
+      }
+    },
+    {
+      "report_id": "FR236",
+      "source_sha256": "0f1ed5a001fa220857740bbb20510725e46ac4588c54c92db064d4701e6ca1a9",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 15,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "SPA3",
+      "source_sha256": "309eeeff90483d0d9133dd49434cda4ec90c69b1b52241e4dab13e2d4f89ef8e",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 4,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR123",
+      "source_sha256": "5fa8ed1f9a0cf4eacb1750217a8d77b347cac134b5d1f491f68a4bae2803b7f4",
+      "counts": {
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR404",
+      "source_sha256": "ed635c370daab95c728190fcf30accfb341e68bcb2190412336cd2fda381aeac",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 12,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR391",
+      "source_sha256": "d7fd2a0a8ae0d21889cf84ebe27c2d75c37f37c25dd8ab7719c05198b7d328ae",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 16,
+        "visible_content_requires_review": 5
+      }
+    },
+    {
+      "report_id": "FR177",
+      "source_sha256": "4146c10ba54d33fe748ca291ae3fd6bee1de1bcf8b0588fe1780cbf32793d848",
+      "counts": {
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR90",
+      "source_sha256": "8ead58fefc495ccb2804c5752c118ef50665ecfb73470192c0ed78d008d20db0",
+      "counts": {
+        "visible_content_requires_review": 15,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 5
+      }
+    },
+    {
+      "report_id": "FR215",
+      "source_sha256": "f31980f4aa4a82a4308babebca30d85778abcbfe89ce37ad535fe3bc352316f7",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 11,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR46",
+      "source_sha256": "4b2df0b3f8e04bac46747c4dac8cdb5b921382d66f2c146663e8638d02de3965",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 20,
+        "visible_content_requires_review": 5
+      }
+    },
+    {
+      "report_id": "MIS2",
+      "source_sha256": "1c341d5fcff689ce1c8138ad37405cf9d90e79c2f07842f116128ecfd46c120b",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 7,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR253",
+      "source_sha256": "d3a56aa0d8f73c8cac7c6d369cf68f08e080ab9f1fd5c3e507cdc6fa55533378",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 13,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "AIS8",
+      "source_sha256": "06497630c716f679898f2b9f82696f88e334bd3a5109196ca5c4f30aafbf3116",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 15,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "PR160",
+      "source_sha256": "f854a349b60ee052db611bcac0bcb769d87960222d97eb6e8f82bdc183f4c497",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 6
+      }
+    },
+    {
+      "report_id": "FR3",
+      "source_sha256": "1f302a1038fa7394225dcb84b161505c09b5e3798d83668e8402c512665695bb",
+      "counts": {
+        "visible_content_requires_review": 18,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 4
+      }
+    },
+    {
+      "report_id": "FR316",
+      "source_sha256": "c4a2679be324c6881457f5987a93c03fabc299e09126f14099a0ca4e795367f8",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 21,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "MIS41",
+      "source_sha256": "1d0fe6db525d59e53259c4ba52ffb522221f8fd9ed23a28de44ea1df5fa2a1b7",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 13,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR43",
+      "source_sha256": "ece103050920e39068dfb0d57380d1e09ce303c5b52d6696cc8970da99669d43",
+      "counts": {
+        "visible_content_requires_review": 13,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 1
+      }
+    },
+    {
+      "report_id": "FR222",
+      "source_sha256": "9a552dbcac30244fd80b6a6f6de7902975019babf524a1d6fba757159aede4cc",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 16,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR50",
+      "source_sha256": "f67b4aed18d639bcb478bf170984b39513cf2b9ca2505a6bab4f2ae6992f1ba6",
+      "counts": {
+        "visible_content_requires_review": 5,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 18
+      }
+    },
+    {
+      "report_id": "FR106",
+      "source_sha256": "76cbd65c4e8edf9c05a7123e0586af6ed2e817674bf08d262dd62b4d7503d592",
+      "counts": {
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR118",
+      "source_sha256": "e0a74d06ea5ff261a9952dfb24026692534e2b86982be3ab37e04bbab14b1962",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 5
+      }
+    },
+    {
+      "report_id": "MIS30",
+      "source_sha256": "53f00b5a7c6d24646458523fb994a8f1a7dd169ff281230e2411bba7298af7c0",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 15,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "MIS26",
+      "source_sha256": "a4756b54e24ac96cbdf30338b9dc5fa2eaf8bf263c2da1d9ee2a023cd9d0c10b",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 14,
+        "visible_content_requires_review": 9
+      }
+    },
+    {
+      "report_id": "FR150",
+      "source_sha256": "8e2a3d63648c6a4c84cd87b91bf0a81a23521c7d94413dfa6064cce642348be8",
+      "counts": {
+        "visible_content_requires_review": 2,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 1
+      }
+    },
+    {
+      "report_id": "FR141",
+      "source_sha256": "6e3acbbd3793e88f6980bb466c88ab9a729e9c7b88034859c8e778ba4d696138",
+      "counts": {
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR403",
+      "source_sha256": "b27a2acdd3c69156002e2e35d5f41850536330a0ce0e6de9a790d8b5401e1ce2",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 22,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR214",
+      "source_sha256": "854ea52d628d0df0d0bd7f55046861689503ee69ac657f7b2f64ac68dfa72af3",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 14,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR263",
+      "source_sha256": "752e183ed419e940b859f13df922cf0f066d90130f82e0f5a4a1d0d55c8a774a",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 11
+      }
+    },
+    {
+      "report_id": "FR241",
+      "source_sha256": "96069a13cde9202bde12baac549bd6890d14e0ab0d1f43619bb1827e15cc0fac",
+      "counts": {
+        "visible_content_requires_review": 1,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 14
+      }
+    },
+    {
+      "report_id": "SPA33",
+      "source_sha256": "0a55682afeaba32849192afbe0b9f7f4a51be01231263a9ba611e3db0110c39a",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 5,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR286",
+      "source_sha256": "05c08802ef908914a05c551b5865ffc26ec699388af9ce6e438b92a7df743d4a",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 17,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR109",
+      "source_sha256": "c6105c8e3a8f96f58aab3d8ce3cccd1cf944d6d9feaf570f69d00d5afc88d5b0",
+      "counts": {
+        "visible_content_requires_review": 129,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 1
+      }
+    },
+    {
+      "report_id": "FR373",
+      "source_sha256": "c0c593e154fde8128385b43b9dcf154e98feee1752ada145b100c07d683eccb8",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 18,
+        "visible_content_requires_review": 5
+      }
+    },
+    {
+      "report_id": "FR203",
+      "source_sha256": "ac103a520548760e8e0ca4e832d98f6766b47db5bde2b2265987570d2c12bb06",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 14
+      }
+    },
+    {
+      "report_id": "FR308",
+      "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 16,
+        "visible_content_requires_review": 4
+      }
+    },
+    {
+      "report_id": "SPA16",
+      "source_sha256": "9f26066f15aa4b4eb87196ff6b3699a62001b10b6bdd0e45e8776fb35674f00d",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 10,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "MIS42",
+      "source_sha256": "86f5ee63acb55fd1761824815a50abc01663e668ec1457dba9a63e577a43b745",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 11,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR337",
+      "source_sha256": "0be460b4285cdf19213d48b171931f6418c4c8612d84a846b78cace19c5f2c52",
+      "counts": {
+        "visible_content_requires_review": 2,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 18
+      }
+    },
+    {
+      "report_id": "FR163",
+      "source_sha256": "99507fe6a7be07845cee6188ac111ec8907f65712b2cdb366e357c9d93ec2862",
+      "counts": {
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR315",
+      "source_sha256": "f20c5d6b8148c62bc6310a62fff01fc0265e056243d46597787d93a31b52750e",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 9
+      }
+    },
+    {
+      "report_id": "AIS7",
+      "source_sha256": "2f1b474460a657c8323ab6283db163e2245e29ae17e670ec088287503feeda8a",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 15,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR367",
+      "source_sha256": "8d121ed6b60161201286de6296e3c422505da36153d77152097c60b370863aa9",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 15,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR199",
+      "source_sha256": "e2af9a54754cd5b27f08e2fb14248a806d57ab9908a0d802b2bf6fb7d7e0c293",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 17,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "MIS33",
+      "source_sha256": "24d1ec65bda91902ff11b4e3640625cc9b3710f56dbc9dc894792e9fc50dfa83",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 12,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR171",
+      "source_sha256": "d0671932bafbb39418c4a8ef88816b075a3dc8951d5cc2de981e80220d18271d",
+      "counts": {
+        "visible_content_requires_review": 1,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 1
+      }
+    },
+    {
+      "report_id": "MIS10",
+      "source_sha256": "a9feca34f8749d12560cff4817bffaf6dfc744e2ec6ddad953562c61f59b685f",
+      "counts": {
+        "visible_content_requires_review": 29,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 9
+      }
+    },
+    {
+      "report_id": "FR297",
+      "source_sha256": "3ce42327fc76d3f1c964edb415879b11f055e48411e2dc4329eba5c75084bcaf",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 17,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR260",
+      "source_sha256": "f8cf17d1b73983ae196bd91f2e9c4af10996dc9f88e0411473d3d833691f3a61",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 17,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "PR167",
+      "source_sha256": "f00481ffa2e534b1bb25feff1ea273853934922129dfbdd6ec274dab8fd05e8b",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 7
+      }
+    },
+    {
+      "report_id": "FR6",
+      "source_sha256": "be922a49282bb1c0719c5f08038fd3e053729cc4efff42a865297ce523de0f72",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 11,
+        "visible_content_requires_review": 8
+      }
+    },
+    {
+      "report_id": "FR264",
+      "source_sha256": "f94204b162722cc98b9f5072c740c05f972d01a4cb18e6a0d17aae02792c790b",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 15,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR134",
+      "source_sha256": "388626064c73757c91754bbc40c0d2d410a4e35e2936c3cffe250e70cb79d2c5",
+      "counts": {
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "MIS7",
+      "source_sha256": "4df7fc3337a6f9557f997515f367336e0a40327f9b6f0b993cc23c410ae4d875",
+      "counts": {
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "MIS12",
+      "source_sha256": "70ddb5fc3076f1d950167058dd3af11f31887265adc50f6fe322b7bf260dda48",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 9
+      }
+    },
+    {
+      "report_id": "AIS1",
+      "source_sha256": "326717ee4e33293bfbd5286c544363fc673884a2b77419d3f0ff63f981e63692",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 2,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR280",
+      "source_sha256": "59491f81c53d6193f79cade1af8709aad3bcd9ef28a46a97c6da7ccff91a64e4",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 14,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR86",
+      "source_sha256": "23922dcbd4bb25d33b27fe5a85b2558b6d2f86c7064234bfea09ffec5f2bd635",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 16,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR289",
+      "source_sha256": "2bcc4f6b11a60848cda6f203d624a2aa9912fa4b4db900b9a96628eba3fec596",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 14,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "SPA36",
+      "source_sha256": "759056439e9aa001a00ba3b163f111747dc2ee5c5abe78ec2899c689c93083a9",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 15,
+        "visible_content_requires_review": 6
+      }
+    },
+    {
+      "report_id": "FR76",
+      "source_sha256": "abe7713794b0da01cbef89bb40050d836ac563379019d70994111d859f6c8585",
+      "counts": {
+        "visible_content_requires_review": 10,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 2
+      }
+    },
+    {
+      "report_id": "FR345",
+      "source_sha256": "59d2e4040e65df3ce8c14593b80fc8ab26f7ff56603c09a88060914c1b287875",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 19,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR128",
+      "source_sha256": "0f85fb3cd1d2b9ec2f3e3feb3e382b053bde5ab118420438ec0569212b8a9022",
+      "counts": {
+        "visible_content_requires_review": 5
+      }
+    },
+    {
+      "report_id": "SPA15",
+      "source_sha256": "8b073ba9532bb57c8237c36e16df0f4516156df441b3133736bd0454d8ac33e1",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 25,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR136",
+      "source_sha256": "0e1f9d36b60f75ac8a2add9032c539398e0ea3ec5246a911186b9f3c1e8b91be",
+      "counts": {
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR98",
+      "source_sha256": "e4aafac03715b15c8511d00afd4c349962fdd1a17f15b69656ed2bd03dee6602",
+      "counts": {
+        "visible_content_requires_review": 17,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 2
+      }
+    },
+    {
+      "report_id": "FR256",
+      "source_sha256": "a997e7ed7f2f28abf437977a2998cb723e7d985d4c3b34e32da5475d866b6604",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 19,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR53",
+      "source_sha256": "d96c1cc32bbc84548ed9af3fc693d93ec36c9cda0d16763c5354983aa9a521be",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 13,
+        "visible_content_requires_review": 6
+      }
+    },
+    {
+      "report_id": "FR81",
+      "source_sha256": "1db4ff88d5520b7ad3a722bc03566864eda06c565791b34460d14f8d7071e3d9",
+      "counts": {
+        "visible_content_requires_review": 11,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 14
+      }
+    },
+    {
+      "report_id": "MIS15",
+      "source_sha256": "9eee68d9d239e9074d72fdcf7b1dfd0d967910e31d305169871571e8b6eaf630",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 10,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR397",
+      "source_sha256": "12e99ddc4a98b7187de5488c1578be47481223aa5a3eacbed12f2a7f9ba4b57b",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 16,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR353",
+      "source_sha256": "1edd03f356531e8c26b994c06cd0802cc96f370fe34f1a689901983dbfa7580b",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 21,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "MIS28",
+      "source_sha256": "6533fa897ac4fade888cbacae1a5cd8cae21bf6a41ee1d1a4ef1fc0330c8aa1e",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 13,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "MIS19",
+      "source_sha256": "3951c681664987b04ae018cfe8e06baa6d02b6633c81ad67333259468ecde94a",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 12,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR27",
+      "source_sha256": "c3d797b2fedbec333a39b75307f60b0db7dea853d0dd4bacab1726582700fbc2",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 20,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "MIS37",
+      "source_sha256": "8e2daabe1b358354ea873ca60eab2ac6693c5366766279b149f9f8d0c5d4edfe",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 11,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR42",
+      "source_sha256": "16c0010805fc3350b2c5edf633847699712a5458b49565ada29eeb4188cc97da",
+      "counts": {
+        "visible_content_requires_review": 8,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 13
+      }
+    },
+    {
+      "report_id": "SPA12",
+      "source_sha256": "17e2055c8c19ab4540dd5aadb17c6b1ac8c6c7f2364f754760d9fbe0e2b70f12",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 20
+      }
+    },
+    {
+      "report_id": "FR401",
+      "source_sha256": "17652ebda8a27c4c5943697ee208b096eef309a86a38b5c6962cf06096ec3fde",
+      "counts": {
+        "visible_content_requires_review": 6,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 20
+      }
+    },
+    {
+      "report_id": "FR271",
+      "source_sha256": "43f8a34e2cbc75337a2725b96a14fd68d009b43e4c22ae9991fd70b5b791f34f",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 16
+      }
+    },
+    {
+      "report_id": "FR369",
+      "source_sha256": "8c8e52c2e57909953dc1a30d7dbcd6c8113919b55df879042bf0a4b65f5b1738",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 11,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR390",
+      "source_sha256": "c1fffc1c6f816835ebc82b7c0f4ab5c40e998c684076f0da8e4280fa637895f9",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 11,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR122",
+      "source_sha256": "1c3670cacb9ef62e48dbc0817f265bdb6b2a94f5a7966aa98f41d11e8e676a77",
+      "counts": {
+        "visible_content_requires_review": 4,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 1
+      }
+    },
+    {
+      "report_id": "FR382",
+      "source_sha256": "7975d55fdd61ffe2921ba75df5cf928a25203638e3013285176c90cd47a26bcf",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 19,
+        "visible_content_requires_review": 4
+      }
+    },
+    {
+      "report_id": "MIS17",
+      "source_sha256": "bdc7de6af55350cdd01911eebcd83ce4c420c59209f75657d7b9b736c542c6ec",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 9,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "MIS29",
+      "source_sha256": "8a3d9fbc1d58bfe2db1fa17cce97659d4bc405ab742f67f821933e683132fba2",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 9,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "MIS40",
+      "source_sha256": "c2f52310b699d8ad8127001bee12b4865ac031c0abbc769a59505e3b6d70ed6c",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 11,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR255",
+      "source_sha256": "df05f8d8e1d4c4f14009a9ee325210095918a47e16bad169408b9b0bb40132e4",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 12
+      }
+    },
+    {
+      "report_id": "FR322",
+      "source_sha256": "218d25925acb97ae2ff129a35b283f74f0974c35577ff5c21a706d1c547524ba",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 23,
+        "visible_content_requires_review": 7
+      }
+    },
+    {
+      "report_id": "MIS39",
+      "source_sha256": "d7e3d69b39a4236678639f93583892e32efcd91b9596b0cee6fbd9f4dd46a7ba",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 13,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR328",
+      "source_sha256": "fccab77b0f3e1f801d58592e732bcbaf97d597363a1438b6c87ec602beeee5cc",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 19
+      }
+    },
+    {
+      "report_id": "FR162",
+      "source_sha256": "294273667f6dfe802c00d24f38840f270dfa8db0b9c09ffef39c45e6c41cee2b",
+      "counts": {
+        "visible_content_requires_review": 1,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 2
+      }
+    },
+    {
+      "report_id": "FR245",
+      "source_sha256": "60185e5765d759b76d36e53d6f4b8542dee0e038f69cab720877058571d715b8",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 7,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "SPA9",
+      "source_sha256": "d3a92590f5633fdb54bd0bacdb277295a602b3660166f7718cc7ebe273033214",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 9,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "SPA27",
+      "source_sha256": "3edea3c0bcba3c9cdf30e0abc8e266ec0f37bb16a73d1a021ea52e369292fac1",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 11,
+        "visible_content_requires_review": 8
+      }
+    },
+    {
+      "report_id": "FR259",
+      "source_sha256": "a401b6c75c22d752b06870d3411280f0124ef3f3649f17b7fd12660c0db0d8b0",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 12,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "SPA6",
+      "source_sha256": "f2da6a6d420c5a28fb5249113e1c7ef0a51371f7d9b1ce35b0dd438a866bc713",
+      "counts": {
+        "visible_content_requires_review": 1,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 1
+      }
+    },
+    {
+      "report_id": "FR305",
+      "source_sha256": "0eca9d4554744cb18f43669c3733555a2df9540624857d7957889ec264229eb3",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 9,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR371",
+      "source_sha256": "c59e7eeb372f2a3b24d590dbe34ca3fda89c4583eadafb5de1e97624966ca832",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 18,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "MIS27",
+      "source_sha256": "914e9763f1e151ce0c386b505a4217110aeae804e667ed42a3fcae2b7152d107",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 12,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR62",
+      "source_sha256": "f402eb5354a869f1fc0f278abb2b8fd09e3b51631b73c948afc4e695de681b80",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 21,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "FR331",
+      "source_sha256": "3a25f985d21c512846b7852a23fb1c1169f7ec8e3c218be9d38310bbe341b2c7",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 19,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "AIS10",
+      "source_sha256": "be06a9b35f48822e75e31f0bba35259571b06b78fd43e725a9414c8b34ead5cf",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 15,
+        "visible_content_requires_review": 4
+      }
+    },
+    {
+      "report_id": "SPA18",
+      "source_sha256": "8a59df3ad15186f13cdc46a05ee25f1fe923c085d1118ececc0c2913d667499a",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 9,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR267",
+      "source_sha256": "a675f46a56332e86b529dadc77c60b7c4d592d14babc69a85a59fdaa69e9ac35",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 14,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "MIS5",
+      "source_sha256": "16d4cb7857fc905fed440867eb52a1693b67dba3a17928a490672a344ae75916",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 12,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR360",
+      "source_sha256": "9fe3f9fdd9276874498ad818af9d90e1ef2eb8d040ebce027d75850c4a5ae0a9",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 20,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR319",
+      "source_sha256": "0abc04809cb2a10ba04447df3b334f25b49b9ccc3bf45bc6eab58274a77fce0b",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 14,
+        "visible_content_requires_review": 4
+      }
+    },
+    {
+      "report_id": "AIS6",
+      "source_sha256": "564b2f3263905b89d44983062f07f990e7c3cb687f3520a9a9b65be7c2dcba84",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 15,
+        "visible_content_requires_review": 3
+      }
+    },
+    {
+      "report_id": "FR202",
+      "source_sha256": "46fdbac375b89b530ad92a23316564c290d9b6f551542569fb87b950a8dd912b",
+      "counts": {
+        "visible_content_requires_review": 1,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 2
+      }
+    },
+    {
+      "report_id": "FR16",
+      "source_sha256": "59d204fd95c4c6a5730b3a414fc832f06a22f3e9eab5379946b4c8c9b8c351ad",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 9,
+        "visible_content_requires_review": 10
+      }
+    },
+    {
+      "report_id": "FR75",
+      "source_sha256": "b7a076687de9e19aaff39e2071101624a188d96f1a215e42464e413adec76692",
+      "counts": {
+        "visible_content_requires_review": 5,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 14
+      }
+    },
+    {
+      "report_id": "FR22",
+      "source_sha256": "ca9a1067afb53c47c42eae8d05e2d7cc6a34888e57d4c61c063c7f6038ad02d4",
+      "counts": {
+        "visible_content_requires_review": 22,
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 3
+      }
+    },
+    {
+      "report_id": "FR261",
+      "source_sha256": "a9f5d42b95d277c6f2fe6a32fa5fba217780121189c6bbecf710343955d96ddf",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 9,
+        "visible_content_requires_review": 34
+      }
+    },
+    {
+      "report_id": "FR166",
+      "source_sha256": "cbdf547ac425cc08108b12935f60e56f6e6da73d18ddd524a4a838a51fbbc945",
+      "counts": {
+        "visible_content_requires_review": 297
+      }
+    },
+    {
+      "report_id": "FR213",
+      "source_sha256": "c0007686a7863fdf45ab752a047d8c9293f4bf049d143d00afdb758fd3e3f232",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 9
+      }
+    },
+    {
+      "report_id": "FR204",
+      "source_sha256": "2d8185b951a67c8ee13a09d3c9f81735b223150f9aba492d0dadc6a7c75bdc72",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 13,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "SPA14",
+      "source_sha256": "71c4225f959b91615ce589bcfb442cd10b2ac6f5393de761e8a7d076ecc82902",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 27
+      }
+    },
+    {
+      "report_id": "MIS3",
+      "source_sha256": "13f9bdc53f6833f520310eacdc339fc3bf1eeeaf45c6e6ce9bfcba7e453eb892",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 8
+      }
+    },
+    {
+      "report_id": "MIS11",
+      "source_sha256": "9e89c0366078ed10fc4eb53558b3f3674098c87a403e87f89652aa6defa289c1",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 7,
+        "visible_content_requires_review": 1
+      }
+    },
+    {
+      "report_id": "FR399",
+      "source_sha256": "8f218e2d7fbcdbb298302e165da5565aea647d3037d1bea4ab5eff73d2c394f9",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 17,
+        "visible_content_requires_review": 2
+      }
+    },
+    {
+      "report_id": "SPA17",
+      "source_sha256": "f602dba8171822095be864b56dde89a9a458a4d6ab5146fa89a680338dd0ed14",
+      "counts": {
+        "uniform_white_at_72dpi_not_proof_of_source_absence": 14,
+        "visible_content_requires_review": 12
+      }
+    }
+  ]
+}

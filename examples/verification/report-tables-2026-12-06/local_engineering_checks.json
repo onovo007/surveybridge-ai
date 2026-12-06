@@ -1,0 +1,13 @@
+{
+  "tests_passed": 85,
+  "installed_wheel_test_seconds": 25.85,
+  "ruff": "passed",
+  "format": "passed",
+  "skill_sync": "passed",
+  "dependency_check": "passed",
+  "new_remote_ci": "pending",
+  "native_agent_table_acceptance": "not_repeated",
+  "scientific_review_complete": false,
+  "pr166_installed_wheel_source_guard": "passed",
+  "windows_json_unicode_roundtrip": "passed"
+}

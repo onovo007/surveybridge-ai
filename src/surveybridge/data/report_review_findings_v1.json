@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "findings": [
+    {
+      "finding_id": "PR166_TABLE13_CAPTION_YEAR_2026_12_06",
+      "report_id": "PR166",
+      "source_url": "https://dhsprogram.com/pubs/pdf/PR166/PR166.pdf",
+      "pdf_sha256": "6917a48ddb5ff5054818e8089d7a5b77e0d2e41f0869fe81e0c7a2ae6e1bee87",
+      "pdf_pages": [31],
+      "printed_page": "29",
+      "table_label": "13",
+      "issue_type": "caption_year_inconsistency",
+      "reviewed_date": "2026-12-06",
+      "review_type": "implementation_agent_visual_source_check_not_independent_peer_review",
+      "finding": "The IYCF table caption identifies Nigeria DHS 2023–24, while the report identifies mini-DHS 2025–26. The source does not establish whether this is a caption error or earlier-survey content.",
+      "required_action": "Do not assign this table's estimates to NG2025DHS without authoritative clarification.",
+      "status": "requires_authoritative_clarification"
+    }
+  ]
+}

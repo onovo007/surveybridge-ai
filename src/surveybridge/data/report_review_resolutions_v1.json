@@ -1,0 +1,413 @@
+{
+  "schema_version": 1,
+  "resolutions": [
+    {
+      "finding_id": "PR166_TABLE13_CAPTION_YEAR_2026_12_06",
+      "resolution_status": "resolved_for_selected_estimates_using_official_final_report",
+      "preliminary_source_sha256": "6917a48ddb5ff5054818e8089d7a5b77e0d2e41f0869fe81e0c7a2ae6e1bee87",
+      "preferred_report_id": "FR404",
+      "preferred_source_url": "https://www.dhsprogram.com/pubs/pdf/FR404/FR404.pdf",
+      "preferred_source_sha256": "ed635c370daab95c728190fcf30accfb341e68bcb2190412336cd2fda381aeac",
+      "publication_date": "2026-11",
+      "survey_id": "NG2025DHS",
+      "official_survey_number": 636,
+      "evidence": "All five PR166 Table 13 values and displayed denominators match FR404 Table 11.10, which explicitly identifies Nigeria Mini-DHS 2025–26. PR157 earlier-round values and denominators differ.",
+      "publisher_erratum_observed": false,
+      "historical_caption_issue_retained": true,
+      "independent_researcher_acceptance": false,
+      "current_research_action": "Use FR404 Table 11.10 as the source for these five 2025–26 estimates. Preserve the PR166 caption discrepancy; do not describe it as a publisher-issued correction.",
+      "estimates": [
+        {
+          "source_indicator_abbreviation": "EIBF",
+          "indicator_label": "Early initiation of breastfeeding",
+          "value": 47.3,
+          "unit": "Percent",
+          "population": "Children born in the 2 years preceding the survey, living or dead",
+          "definition": "Put to the breast within 1 hour of birth",
+          "geography": "Nigeria, report-wide IYCF summary",
+          "displayed_denominator": 6786,
+          "denominator_weighting": "not_relabelled_as_unweighted_sample_size",
+          "denominator_definition": "Children born in the 2 years preceding the survey, living or dead",
+          "lower_ci": null,
+          "upper_ci": null,
+          "api_indicator_id": null,
+          "report_id": "FR404",
+          "survey_id": "NG2025DHS",
+          "country_id": "NG",
+          "pdf_page": 277,
+          "printed_page": "241",
+          "table_label": "11.10",
+          "source_url": "https://www.dhsprogram.com/pubs/pdf/FR404/FR404.pdf",
+          "source_sha256": "ed635c370daab95c728190fcf30accfb341e68bcb2190412336cd2fda381aeac",
+          "source_transcription_verified": true,
+          "definition_reviewed": true,
+          "independent_researcher_acceptance": false,
+          "publication_comparability_verified": false,
+          "checks": [
+            {
+              "field": "value",
+              "raw_text": "47.3",
+              "bbox_top_origin": [
+                491.1,
+                120.45420000000001,
+                504.77496,
+                127.4742
+              ],
+              "independent_parser_text": "47.3",
+              "technical_agreement": true
+            },
+            {
+              "field": "displayed_denominator",
+              "raw_text": "6,786",
+              "bbox_top_origin": [
+                487.2,
+                136.9742,
+                504.7851,
+                143.99419999999998
+              ],
+              "independent_parser_text": "6,786",
+              "technical_agreement": true
+            }
+          ],
+          "preliminary_counterpart": {
+            "report_id": "PR166",
+            "pdf_page": 31,
+            "table_label": "13",
+            "value": 47.3,
+            "displayed_denominator": 6786,
+            "caption_conflict_retained": true
+          },
+          "previous_round_counterpart": {
+            "report_id": "PR157",
+            "survey_id": null,
+            "pdf_page": 55,
+            "table_label": "18",
+            "value": 35.5,
+            "displayed_denominator": 11407,
+            "source_sha256": "94af6e60f7ed2651d192aee50593786ca5732b844a49f4d6003145d22fd820f8",
+            "reported_survey_label": "Nigeria DHS 2023–24",
+            "canonical_join_status": "not_asserted_from_unlisted_preliminary_metadata",
+            "corresponding_final_report_id": "FR395",
+            "corresponding_final_survey_id": "NG2024DHS"
+          }
+        },
+        {
+          "source_indicator_abbreviation": "EBF",
+          "indicator_label": "Exclusive breastfeeding under 6 months",
+          "value": 34.2,
+          "unit": "Percent",
+          "population": "Youngest children age 0–5 months living with their mother",
+          "definition": "Fed exclusively with breast milk during the previous day",
+          "geography": "Nigeria, report-wide IYCF summary",
+          "displayed_denominator": 1840,
+          "denominator_weighting": "not_relabelled_as_unweighted_sample_size",
+          "denominator_definition": "Youngest children age 0–5 months living with their mother",
+          "lower_ci": null,
+          "upper_ci": null,
+          "api_indicator_id": null,
+          "report_id": "FR404",
+          "survey_id": "NG2025DHS",
+          "country_id": "NG",
+          "pdf_page": 277,
+          "printed_page": "241",
+          "table_label": "11.10",
+          "source_url": "https://www.dhsprogram.com/pubs/pdf/FR404/FR404.pdf",
+          "source_sha256": "ed635c370daab95c728190fcf30accfb341e68bcb2190412336cd2fda381aeac",
+          "source_transcription_verified": true,
+          "definition_reviewed": true,
+          "independent_researcher_acceptance": false,
+          "publication_comparability_verified": false,
+          "checks": [
+            {
+              "field": "value",
+              "raw_text": "34.2",
+              "bbox_top_origin": [
+                491.1,
+                191.45420000000001,
+                504.77496,
+                198.4742
+              ],
+              "independent_parser_text": "34.2",
+              "technical_agreement": true
+            },
+            {
+              "field": "displayed_denominator",
+              "raw_text": "1,840",
+              "bbox_top_origin": [
+                487.2,
+                207.95420000000001,
+                504.7851,
+                214.9742
+              ],
+              "independent_parser_text": "1,840",
+              "technical_agreement": true
+            }
+          ],
+          "preliminary_counterpart": {
+            "report_id": "PR166",
+            "pdf_page": 31,
+            "table_label": "13",
+            "value": 34.2,
+            "displayed_denominator": 1840,
+            "caption_conflict_retained": true
+          },
+          "previous_round_counterpart": {
+            "report_id": "PR157",
+            "survey_id": null,
+            "pdf_page": 55,
+            "table_label": "18",
+            "value": 28.8,
+            "displayed_denominator": 2734,
+            "source_sha256": "94af6e60f7ed2651d192aee50593786ca5732b844a49f4d6003145d22fd820f8",
+            "reported_survey_label": "Nigeria DHS 2023–24",
+            "canonical_join_status": "not_asserted_from_unlisted_preliminary_metadata",
+            "corresponding_final_report_id": "FR395",
+            "corresponding_final_survey_id": "NG2024DHS"
+          }
+        },
+        {
+          "source_indicator_abbreviation": "MDD",
+          "indicator_label": "Minimum dietary diversity 6–23 months",
+          "value": 17.9,
+          "unit": "Percent",
+          "population": "Youngest children age 6–23 months living with their mother",
+          "definition": "Foods and beverages from at least five of eight defined food groups during the previous day",
+          "geography": "Nigeria, report-wide IYCF summary",
+          "displayed_denominator": 4347,
+          "denominator_weighting": "not_relabelled_as_unweighted_sample_size",
+          "denominator_definition": "Youngest children age 6–23 months living with their mother",
+          "lower_ci": null,
+          "upper_ci": null,
+          "api_indicator_id": null,
+          "report_id": "FR404",
+          "survey_id": "NG2025DHS",
+          "country_id": "NG",
+          "pdf_page": 277,
+          "printed_page": "241",
+          "table_label": "11.10",
+          "source_url": "https://www.dhsprogram.com/pubs/pdf/FR404/FR404.pdf",
+          "source_sha256": "ed635c370daab95c728190fcf30accfb341e68bcb2190412336cd2fda381aeac",
+          "source_transcription_verified": true,
+          "definition_reviewed": true,
+          "independent_researcher_acceptance": false,
+          "publication_comparability_verified": false,
+          "checks": [
+            {
+              "field": "value",
+              "raw_text": "17.9",
+              "bbox_top_origin": [
+                491.1,
+                351.1742,
+                504.77496,
+                358.19419999999997
+              ],
+              "independent_parser_text": "17.9",
+              "technical_agreement": true
+            },
+            {
+              "field": "displayed_denominator",
+              "raw_text": "4,347",
+              "bbox_top_origin": [
+                487.2,
+                374.8742,
+                504.7851,
+                381.89419999999996
+              ],
+              "independent_parser_text": "4,347",
+              "technical_agreement": true
+            }
+          ],
+          "preliminary_counterpart": {
+            "report_id": "PR166",
+            "pdf_page": 31,
+            "table_label": "13",
+            "value": 17.9,
+            "displayed_denominator": 4347,
+            "caption_conflict_retained": true
+          },
+          "previous_round_counterpart": {
+            "report_id": "PR157",
+            "survey_id": null,
+            "pdf_page": 55,
+            "table_label": "18",
+            "value": 12.4,
+            "displayed_denominator": 7611,
+            "source_sha256": "94af6e60f7ed2651d192aee50593786ca5732b844a49f4d6003145d22fd820f8",
+            "reported_survey_label": "Nigeria DHS 2023–24",
+            "canonical_join_status": "not_asserted_from_unlisted_preliminary_metadata",
+            "corresponding_final_report_id": "FR395",
+            "corresponding_final_survey_id": "NG2024DHS"
+          }
+        },
+        {
+          "source_indicator_abbreviation": "SWB",
+          "indicator_label": "Sweet beverage consumption 6–23 months",
+          "value": 52.9,
+          "unit": "Percent",
+          "population": "Youngest children age 6–23 months living with their mother",
+          "definition": "Given a sweet beverage during the previous day",
+          "geography": "Nigeria, report-wide IYCF summary",
+          "displayed_denominator": 4347,
+          "denominator_weighting": "not_relabelled_as_unweighted_sample_size",
+          "denominator_definition": "Youngest children age 6–23 months living with their mother",
+          "lower_ci": null,
+          "upper_ci": null,
+          "api_indicator_id": null,
+          "report_id": "FR404",
+          "survey_id": "NG2025DHS",
+          "country_id": "NG",
+          "pdf_page": 277,
+          "printed_page": "241",
+          "table_label": "11.10",
+          "source_url": "https://www.dhsprogram.com/pubs/pdf/FR404/FR404.pdf",
+          "source_sha256": "ed635c370daab95c728190fcf30accfb341e68bcb2190412336cd2fda381aeac",
+          "source_transcription_verified": true,
+          "definition_reviewed": true,
+          "independent_researcher_acceptance": false,
+          "publication_comparability_verified": false,
+          "checks": [
+            {
+              "field": "value",
+              "raw_text": "52.9",
+              "bbox_top_origin": [
+                491.1,
+                580.9341999999999,
+                504.77496,
+                587.9541999999999
+              ],
+              "independent_parser_text": "52.9",
+              "technical_agreement": true
+            },
+            {
+              "field": "displayed_denominator",
+              "raw_text": "4,347",
+              "bbox_top_origin": [
+                487.2,
+                599.0542,
+                504.7851,
+                606.0742
+              ],
+              "independent_parser_text": "4,347",
+              "technical_agreement": true
+            }
+          ],
+          "preliminary_counterpart": {
+            "report_id": "PR166",
+            "pdf_page": 31,
+            "table_label": "13",
+            "value": 52.9,
+            "displayed_denominator": 4347,
+            "caption_conflict_retained": true
+          },
+          "previous_round_counterpart": {
+            "report_id": "PR157",
+            "survey_id": null,
+            "pdf_page": 55,
+            "table_label": "18",
+            "value": 41.2,
+            "displayed_denominator": 7611,
+            "source_sha256": "94af6e60f7ed2651d192aee50593786ca5732b844a49f4d6003145d22fd820f8",
+            "reported_survey_label": "Nigeria DHS 2023–24",
+            "canonical_join_status": "not_asserted_from_unlisted_preliminary_metadata",
+            "corresponding_final_report_id": "FR395",
+            "corresponding_final_survey_id": "NG2024DHS"
+          }
+        },
+        {
+          "source_indicator_abbreviation": "UFC",
+          "indicator_label": "Unhealthy food consumption 6–23 months",
+          "value": 31.8,
+          "unit": "Percent",
+          "population": "Youngest children age 6–23 months living with their mother",
+          "definition": "Fed selected sentinel unhealthy foods during the previous day",
+          "geography": "Nigeria, report-wide IYCF summary",
+          "displayed_denominator": 4347,
+          "denominator_weighting": "not_relabelled_as_unweighted_sample_size",
+          "denominator_definition": "Youngest children age 6–23 months living with their mother",
+          "lower_ci": null,
+          "upper_ci": null,
+          "api_indicator_id": null,
+          "report_id": "FR404",
+          "survey_id": "NG2025DHS",
+          "country_id": "NG",
+          "pdf_page": 277,
+          "printed_page": "241",
+          "table_label": "11.10",
+          "source_url": "https://www.dhsprogram.com/pubs/pdf/FR404/FR404.pdf",
+          "source_sha256": "ed635c370daab95c728190fcf30accfb341e68bcb2190412336cd2fda381aeac",
+          "source_transcription_verified": true,
+          "definition_reviewed": true,
+          "independent_researcher_acceptance": false,
+          "publication_comparability_verified": false,
+          "checks": [
+            {
+              "field": "value",
+              "raw_text": "31.8",
+              "bbox_top_origin": [
+                491.1,
+                621.6741999999999,
+                504.77496,
+                628.6941999999999
+              ],
+              "independent_parser_text": "31.8",
+              "technical_agreement": true
+            },
+            {
+              "field": "displayed_denominator",
+              "raw_text": "4,347",
+              "bbox_top_origin": [
+                487.2,
+                645.4341999999999,
+                504.7851,
+                652.4541999999999
+              ],
+              "independent_parser_text": "4,347",
+              "technical_agreement": true
+            }
+          ],
+          "preliminary_counterpart": {
+            "report_id": "PR166",
+            "pdf_page": 31,
+            "table_label": "13",
+            "value": 31.8,
+            "displayed_denominator": 4347,
+            "caption_conflict_retained": true
+          },
+          "previous_round_counterpart": {
+            "report_id": "PR157",
+            "survey_id": null,
+            "pdf_page": 55,
+            "table_label": "18",
+            "value": 23.7,
+            "displayed_denominator": 7611,
+            "source_sha256": "94af6e60f7ed2651d192aee50593786ca5732b844a49f4d6003145d22fd820f8",
+            "reported_survey_label": "Nigeria DHS 2023–24",
+            "canonical_join_status": "not_asserted_from_unlisted_preliminary_metadata",
+            "corresponding_final_report_id": "FR395",
+            "corresponding_final_survey_id": "NG2024DHS"
+          }
+        }
+      ],
+      "review_type": "implementation_agent_visual_transcription_and_definition_review_not_independent_acceptance",
+      "visual_sources_reviewed": [
+        {
+          "report_id": "PR166",
+          "pdf_page": 31
+        },
+        {
+          "report_id": "FR404",
+          "pdf_page": 277
+        },
+        {
+          "report_id": "PR157",
+          "pdf_page": 55
+        },
+        {
+          "report_id": "FR395",
+          "pdf_page": 379
+        }
+      ],
+      "preliminary_report_id": "PR166"
+    }
+  ]
+}
