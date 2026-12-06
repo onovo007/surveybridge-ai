@@ -221,5 +221,22 @@ def ssa_export(run_id: str, output_dir: str):
     execute("export_regional_project", run_id=run_id, output_dir=output_dir)
 
 
+@app.command("report-ocr")
+def report_ocr(report_url: str, first_page: int = 1, page_count: int = 1, language: str = "fra"):
+    """Recover scanned page candidates; requires ocr extra and operator-installed models."""
+    execute(
+        "recover_report_ocr",
+        report_url=report_url,
+        first_page=first_page,
+        page_count=page_count,
+        language=language,
+    )
+
+
+@app.command("reviewed-report-estimates")
+def reviewed_report_estimates(report_url: str, refresh: bool = False):
+    execute("get_reviewed_report_estimates", report_url=report_url, refresh=refresh)
+
+
 if __name__ == "__main__":
     app()

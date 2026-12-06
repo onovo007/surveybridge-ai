@@ -1,0 +1,14 @@
+{
+  "tests_passed": 97,
+  "final_fresh_wheel_test_seconds": 33.95,
+  "mcp_tools": 15,
+  "real_new_tool_calls": 2,
+  "ruff_lint": "passed",
+  "ruff_format": "passed",
+  "skill_sync": "passed",
+  "dependency_check": "passed",
+  "distribution_private_path_scan": "passed",
+  "independent_researcher_acceptance": false,
+  "all_country_all_round_scientific_acceptance": false,
+  "source_review_scope": "Five explicitly registered FR404 feeding measures; OCR recognition remains candidates"
+}

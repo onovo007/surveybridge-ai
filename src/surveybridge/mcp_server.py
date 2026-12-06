@@ -205,5 +205,25 @@ def surveybridge_extract_report_tables(
     )
 
 
+@mcp.tool()
+def surveybridge_recover_report_ocr(
+    report_url: str, first_page: int = 1, page_count: int = 1, language: str = "fra"
+) -> Result:
+    """Recover 1–3 explicit scanned PDF pages with two operator-installed Tesseract language models. Preserve images, source/model hashes, raw words, coordinates and disagreements. OCR scores are not survey confidence intervals; no scientific estimate is auto-accepted."""
+    return invoke(
+        "recover_report_ocr",
+        report_url=report_url,
+        first_page=first_page,
+        page_count=page_count,
+        language=language,
+    )
+
+
+@mcp.tool()
+def surveybridge_get_reviewed_report_estimates(report_url: str, refresh: bool = False) -> Result:
+    """Return only explicitly source-reviewed report estimates after exact PDF-hash validation. For PR166, use the registered FR404 final-source resolution without altering the preliminary source or claiming an erratum. Does not certify comparisons or independent acceptance."""
+    return invoke("get_reviewed_report_estimates", report_url=report_url, refresh=refresh)
+
+
 if __name__ == "__main__":
     main()

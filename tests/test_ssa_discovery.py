@@ -422,7 +422,9 @@ def test_additive_tools_real_stdio_offline(regional_service):
         ):
             await session.initialize()
             tools = {t.name for t in (await session.list_tools()).tools}
-            assert len(tools) == 13
+            assert len(tools) == 15
+            assert "surveybridge_get_reviewed_report_estimates" in tools
+            assert "surveybridge_recover_report_ocr" in tools
             assert {
                 "surveybridge_index_report_tables",
                 "surveybridge_extract_report_tables",
@@ -434,9 +436,21 @@ def test_additive_tools_real_stdio_offline(regional_service):
                     "surveybridge_get_report_metadata",
                     {"report_url": "https://dhsprogram.com/pubs/pdf/PR166/PR166.pdf"},
                 ),
+                (
+                    "surveybridge_get_reviewed_report_estimates",
+                    {"report_url": "https://dhsprogram.com/pubs/pdf/FR3/FR3.pdf"},
+                ),
             ]:
                 result = await session.call_tool(name, arguments)
                 assert result.structured_content["status"] == "ok", result
+            result = await session.call_tool(
+                "surveybridge_recover_report_ocr",
+                {
+                    "report_url": "https://dhsprogram.com/pubs/pdf/FR101/FR101.pdf",
+                    "first_page": 0,
+                },
+            )
+            assert result.structured_content["status"] == "error", result
             result = await session.call_tool(
                 "surveybridge_run_regional_project",
                 {

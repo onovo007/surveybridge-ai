@@ -1,6 +1,8 @@
 # SSA and publication discovery architecture — unreleased extension
 
-The 6 December development addition is documented in [report-table extraction and verification](REPORT_TABLE_REVIEW.md). It adds two opt-in table-candidate tools and a separate private source/artifact namespace. These do not change the metadata tool or accept report candidates into API projects. The original metadata-only release scope below remains historical context.
+The 6 December development addition is documented in [report-table extraction and verification](REPORT_TABLE_REVIEW.md) and [OCR/source review](OCR_SCIENTIFIC_REVIEW.md). It adds two opt-in table-candidate tools, bounded OCR recovery and a curated final-source estimate reader (15 MCP tools in total). Private hash-addressed PDFs, page renders and OCR artifacts remain separate from API projects. The original metadata-only release scope below remains historical context.
+
+`ResearchService` owns the interface delegation. `ReportTableService` provides bounded official-source retrieval and raw candidates. `ReportOCRService` renders selected pages and retains two model passes with hashes, coordinates and disagreements; it never accepts estimates. `ReviewedReportService` reads a versioned curated review registry and refuses a source-hash mismatch. Five Nigeria feeding estimates are currently registered against FR404, with PR166 history preserved. Original source issue records remain immutable and resolutions are additive. Source review does not grant independent researcher acceptance or cross-round comparability. CLI and MCP use these same services.
 
 This document extends the original ARCHITECTURE.md without replacing it. The supplied SSA specification and latest-report addendum are references authorized by the user's implementation request. Existing seven tools, project snapshots and validated four-country outputs remain supported.
 

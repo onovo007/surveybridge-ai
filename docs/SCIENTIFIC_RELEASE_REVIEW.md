@@ -36,6 +36,10 @@ Official source: [DHS HIV prevalence guidance](https://dhsprogram.com/data/Guide
 
 The three guide pages were retrieved successfully by the direct public client on 2 November 2026. Retrieval times and content hashes are in `method_sources.json` alongside the integrity evidence. A separate browsing service returned 403; that response did not prevent direct source review.
 
+## Current OCR and Nigeria final-source review
+
+The 6 December update is documented in [OCR and final-source verification](OCR_SCIENTIFIC_REVIEW.md). FR404 verifies five selected PR166 feeding values and the 2025–26 Mini-DHS identity; the original caption issue remains historical evidence, not an outstanding barrier to using those final-source values. Four selected feeding API IDs now agree numerically, with catalog/report population-wording differences retained. All-country/all-round scientific acceptance remains incomplete. No entire report has acquired scientific certification merely through indexing, parser agreement or OCR recovery. Earlier dated statements below must be read in their original verification scope.
+
 ## Nigeria PR166 and publication history
 
 The source-backed PR166 fixture and archived verification establish an official Nigeria Mini DHS 2025–26 Key Indicators Report. Catalog July 2026 and cover June 2026 are distinct publication evidence. PDF fieldwork 8 December 2025 to 15 February 2026 and API first-of-month dates are preserved separately. Official survey number 636 maps to NG2025DHS; the API's Ongoing label does not invalidate the existence of the official report. PR166's absence from the aggregate publication catalog demonstrates the need for publication-first discovery.

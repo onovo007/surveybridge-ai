@@ -45,12 +45,42 @@ def known_source_findings(source_hash, pages=None):
         .joinpath("report_review_findings_v1.json")
         .read_text(encoding="utf-8")
     )
-    return [
+    findings = [
         r
         for r in registry["findings"]
         if r["pdf_sha256"] == source_hash
         and (pages is None or set(pages).intersection(r["pdf_pages"]))
     ]
+    resolutions = json.loads(
+        files("surveybridge.data")
+        .joinpath("report_review_resolutions_v1.json")
+        .read_text(encoding="utf-8")
+    )
+    for finding in findings:
+        matches = [
+            r
+            for r in resolutions["resolutions"]
+            if r["finding_id"] == finding["finding_id"]
+            and r["preliminary_source_sha256"] == source_hash
+        ]
+        if len(matches) == 1:
+            r = matches[0]
+            finding["historical_status"] = finding["status"]
+            finding["current_status"] = r["resolution_status"]
+            finding["resolution"] = {
+                k: r[k]
+                for k in [
+                    "resolution_status",
+                    "preferred_report_id",
+                    "preferred_source_url",
+                    "preferred_source_sha256",
+                    "current_research_action",
+                    "publisher_erratum_observed",
+                ]
+            }
+            finding["historical_required_action"] = finding["required_action"]
+            finding["required_action"] = r["current_research_action"]
+    return findings
 
 
 def text_agreement(primary, secondary):

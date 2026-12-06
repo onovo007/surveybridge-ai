@@ -1,3 +1,7 @@
+# Unreleased OCR and source-review extension
+
+The development checkout adds optional bounded OCR candidates and explicitly reviewed final-report estimates. Five Nigeria feeding estimates are source-verified against FR404 while preserving PR166 publication history. Neither OCR nor raw table extraction establishes full scientific acceptance. See [current review](OCR_SCIENTIFIC_REVIEW.md). Earlier release entries below describe their dated scope.
+
 # Unreleased SSA and publication extension
 
 Publication-first discovery covers DHS-covered SSA countries using official metadata and versioned UN M49 classification. Adds four MCP tools, checkpointed regional extraction, report/API availability and publication lineage exports. Nigeria PR166, Congo PR167 and Rwanda FR401 have source-backed metadata fixtures. Numerical PDF-table extraction remains disabled.

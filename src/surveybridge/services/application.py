@@ -49,6 +49,24 @@ class ResearchService:
         finally:
             service.close()
 
+    def recover_report_ocr(self, report_url, first_page=1, page_count=1, language="fra"):
+        from surveybridge.services.report_ocr import ReportOCRService
+
+        service = ReportOCRService(self.settings)
+        try:
+            return service.recover(report_url, first_page, page_count, language)
+        finally:
+            service.close()
+
+    def get_reviewed_report_estimates(self, report_url, refresh=False):
+        from surveybridge.services.reviewed_reports import ReviewedReportService
+
+        service = ReviewedReportService(self.settings)
+        try:
+            return service.get(report_url, refresh)
+        finally:
+            service.close()
+
     def extract_report_tables(
         self, report_url, first_page=1, page_count=1, strategy="lines", refresh=False
     ):

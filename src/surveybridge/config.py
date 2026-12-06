@@ -15,6 +15,13 @@ class Settings(BaseModel):
         default_factory=lambda: Path(os.getenv("SURVEYBRIDGE_OUTPUT_ROOT", "outputs")).resolve()
     )
     timeout: float = Field(default=30, gt=0, le=120)
+    ocr_models_root: Path | None = Field(
+        default_factory=lambda: (
+            Path(os.environ["SURVEYBRIDGE_OCR_MODELS_ROOT"]).resolve()
+            if os.getenv("SURVEYBRIDGE_OCR_MODELS_ROOT")
+            else None
+        )
+    )
     retries: int = Field(default=3, ge=0, le=5)
     max_pages: int = Field(default=100, ge=1, le=1000)
     per_page: int = Field(default=1000, ge=1, le=1000)

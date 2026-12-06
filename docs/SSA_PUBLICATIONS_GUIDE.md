@@ -29,7 +29,11 @@ Search follows only validated official public URLs. It never accesses gated data
 
 `SURVEYBRIDGE_OFFLINE=1` uses exact cached API/web metadata and never fetches report bodies. Online metadata cache lifetime is 24 hours; original retrieval times remain unchanged. Last successful country refresh, errors, limits and source-specific completeness are exported. Incremental joins deduplicate report identity and checkpoints prevent duplicate successful extraction tasks. No schedule or background polling is installed.
 
-## PR166 verification
+## Current table and OCR extension
+
+The development checkout now supports bounded native-table candidates, optional OCR recovery and five explicitly reviewed FR404 feeding estimates. See [the current review](OCR_SCIENTIFIC_REVIEW.md) for installation, source hashes, PR166 resolution and interpretation limits. Four selected NG2025DHS feeding IDs now return API observations; do not apply an older survey-wide API-pending label to those checked IDs. Metadata, report estimates and API observations remain separate. The earlier metadata-only verification below records its original scope and dates.
+
+## Archived PR166 metadata verification
 
 The direct official PDF is accessible from this environment even though one web-fetch service returned HTTP 403. Its title/front matter identify a Nigeria Mini-DHS 2025–26 Key Indicators Report. The methods state fieldwork from 8 December 2025 to 15 February 2026. The PDF cover says June 2026; the official publication page says July 2026. Both month-precision dates are preserved. The official page links survey number 636, which maps to NG2025DHS; the API still marks that survey Ongoing and the API publication catalog omits PR166. The report must remain visible despite that metadata disagreement. Verification evidence and source hashes are saved separately; full PDFs are not redistributed.
 

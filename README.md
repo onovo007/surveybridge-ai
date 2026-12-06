@@ -6,9 +6,11 @@ The `feat/ssa-coverage` development branch adds UN M49 SSA coverage, publication
 
 Read the [concept note with verified CI results](docs/SurveyBridge_AI_Concept_Note_CI_Verified_2026-11-02.docx) for goals, architecture, use cases and the proposed adoption plan, and the [scientific release review](docs/SCIENTIFIC_RELEASE_REVIEW.md) for the verified scope and comparison restrictions. The earlier concept note is preserved alongside this revision.
 
-Discover official country, survey and indicator metadata; retrieve public aggregated DHS estimates; flag comparison risks; export auditable CSV, JSON, Excel and executable notebooks. The released beta exposes seven MCP tools; this development checkout exposes thirteen through the official Python MCP SDK, including two optional report-table candidate tools. No AI API key is required by this package.
+Discover official country, survey and indicator metadata; retrieve public aggregated DHS estimates; flag comparison risks; export auditable CSV, JSON, Excel and executable notebooks. The released beta exposes seven MCP tools; this development checkout exposes fifteen through the official Python MCP SDK, including report-table candidates, optional OCR recovery and explicitly reviewed report estimates. No AI API key is required by this package.
 
 The [report-table review workflow](docs/REPORT_TABLE_REVIEW.md) indexes every PDF page and extracts source-located candidates with technical parser checks. Install the `tables` extra to use it. Candidates require visual and scientific review before use as estimates; successful parsing is not a claim that every country, survey round or domain is verified.
+
+See the [OCR and Nigeria final-source review](docs/OCR_SCIENTIFIC_REVIEW.md) for installation, recognition safeguards and the five FR404 estimates that resolve PR166's survey-caption ambiguity for those measures. External researcher acceptance remains outstanding.
 
 Status: **tested beta**, distributed through [GitHub](https://github.com/onovo007/surveybridge-ai). See [the build report](docs/BUILD_REPORT.md) for executed checks and remaining release gates. A 14-day sprint is a development target; external beta testing and cross-platform validation are not assumed complete.
 
@@ -70,6 +72,10 @@ Exports are restricted to a new directory under `SURVEYBRIDGE_OUTPUT_ROOT` (defa
 | `surveybridge_get_report_metadata` | Official metadata/link verification and optional bounded PDF front-matter check |
 | `surveybridge_run_regional_project` | Explicit-indicator country batches with persistent checkpoint/resume |
 | `surveybridge_export_regional_project` | Separate SSA coverage, publication, lineage and reproducibility bundle |
+| `surveybridge_index_report_tables` | Private source-hashed all-page text inventory and table hints |
+| `surveybridge_extract_report_tables` | Bounded page/cell candidates; no automatic scientific acceptance |
+| `surveybridge_recover_report_ocr` | Optional two-model OCR candidates with retained disagreements |
+| `surveybridge_get_reviewed_report_estimates` | Explicitly curated, hash-matched final-source values and review limits |
 
 Every successful application response follows `{status,data,warnings,source,truncated,pagination}`. SDK input-schema errors follow MCP's protocol error contract. The series response contains at most 500 rows; the project and export contain all retrieved rows. Queries exceeding the bounded page budget fail instead of silently saving partial data.
 
