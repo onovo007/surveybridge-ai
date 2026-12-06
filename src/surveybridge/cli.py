@@ -20,7 +20,7 @@ def execute(method, **kwargs):
     service = ResearchService(Settings())
     try:
         result = getattr(service, method)(**kwargs)
-        typer.echo(result.model_dump_json(indent=2))
+        typer.echo(result.model_dump_json(indent=2, ensure_ascii=True))
         if result.status == "error":
             raise typer.Exit(1)
     except (ValueError, OSError, DHSError) as exc:
@@ -150,7 +150,7 @@ def latest_surveys(region: str = "ssa", countries: str | None = None):
             k: result.data[k]
             for k in ("latest_by_country", "country_checks", "source_completeness")
         }
-        typer.echo(result.model_dump_json(indent=2))
+        typer.echo(result.model_dump_json(indent=2, ensure_ascii=True))
     except (ValueError, OSError, DHSError) as exc:
         typer.echo(str(exc), err=True)
         raise typer.Exit(1) from exc
@@ -188,6 +188,31 @@ def ssa_run(
         max_tasks=max_tasks,
         include_publications=include_publications,
         refresh_publications=refresh_publications,
+    )
+
+
+@app.command("report-table-index")
+def report_table_index(report_url: str, refresh: bool = False):
+    """Index every page for table candidates; does not certify extracted estimates."""
+    execute("index_report_tables", report_url=report_url, refresh=refresh)
+
+
+@app.command("report-tables")
+def report_tables(
+    report_url: str,
+    first_page: int = 1,
+    page_count: int = 1,
+    strategy: str = "lines",
+    refresh: bool = False,
+):
+    """Extract page-located candidate cells with two-parser text checks."""
+    execute(
+        "extract_report_tables",
+        report_url=report_url,
+        first_page=first_page,
+        page_count=page_count,
+        strategy=strategy,
+        refresh=refresh,
     )
 
 

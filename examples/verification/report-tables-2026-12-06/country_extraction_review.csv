@@ -1,0 +1,43 @@
+country_id,country_name,core_reports,indexed_reports,index_failed,index_pending,pdf_pages_indexed,reports_with_candidate_audit,candidate_cells,encoding_flagged_pages,coordinate_deferred_pages,pages_without_native_text,scientifically_verified_reports,catalog_complete_relative_to_checked_sources
+AO,Angola,6,6,0,0,1873,6,162295,37,3,94,0,True
+BF,Burkina Faso,7,7,0,0,2790,7,291804,9,8,78,0,True
+BJ,Benin,5,5,0,0,2514,5,259828,2,86,72,0,True
+BT,Botswana,1,1,0,0,200,1,17664,0,0,17,0,True
+BU,Burundi,4,4,0,0,1610,4,150069,1,44,61,0,True
+CD,Congo Democratic Republic,4,4,0,0,2699,4,349254,0,38,47,0,True
+CF,Central African Republic,2,2,0,0,475,2,49796,30,2,29,0,True
+CG,Congo,4,4,0,0,1073,4,111100,41,7,39,0,True
+CI,Cote d'Ivoire,6,6,0,0,2340,6,237100,3,16,90,0,True
+CM,Cameroon,7,7,0,0,2862,7,283397,67,29,149,0,True
+CV,Cape Verde,1,1,0,0,339,1,16047,0,0,14,0,True
+EK,Equatorial Guinea,1,1,0,0,464,1,40921,0,0,16,0,True
+ER,Eritrea,2,2,0,0,679,2,79898,0,1,22,0,True
+ET,Ethiopia,7,7,0,0,3265,7,460692,2,26,93,0,True
+GA,Gabon,3,3,0,0,1579,3,158587,0,15,34,0,True
+GH,Ghana,14,14,0,0,4757,14,623152,100,79,133,0,True
+GM,Gambia,2,2,0,0,998,2,153374,0,9,24,0,True
+GN,Guinea,8,8,0,0,3332,8,293696,3,60,477,0,True
+KE,Kenya,15,15,0,0,5687,15,746463,58,55,169,0,True
+KM,Comoros,2,2,0,0,702,2,60869,0,0,34,0,True
+LB,Liberia,8,8,0,0,2306,8,288910,9,124,115,0,True
+LS,Lesotho,4,4,0,0,2140,4,310344,47,10,49,0,True
+MD,Madagascar,9,9,0,0,2735,9,297005,0,15,87,0,True
+ML,Mali,12,12,0,0,4308,12,429086,2,31,224,0,True
+MR,Mauritania,3,3,0,0,1129,3,114167,0,49,20,0,True
+MW,Malawi,11,11,0,0,4193,11,619507,0,4,136,0,True
+MZ,Mozambique,7,7,0,0,2916,7,328244,3,20,81,0,True
+NG,Nigeria,13,13,0,0,5477,13,859895,63,38,157,0,True
+NI,Niger,7,7,0,0,2402,7,251800,12,8,84,0,True
+NM,Namibia,5,5,0,0,2166,5,302737,0,2,55,0,True
+RW,Rwanda,18,18,0,0,7413,18,743785,21,78,251,0,True
+SL,Sierra Leone,5,5,0,0,1929,5,286793,0,22,78,0,True
+SN,Senegal,25,25,0,0,7937,25,864717,13,101,305,0,True
+ST,Sao Tome and Principe,2,2,0,0,486,2,43248,2,1,20,0,True
+SZ,Eswatini,1,1,0,0,507,1,84677,0,4,2,0,True
+TD,Chad,3,3,0,0,1483,3,151497,17,1,39,0,True
+TG,Togo,4,4,0,0,1195,4,84182,0,9,343,0,True
+TZ,Tanzania,15,15,0,0,5815,15,926173,61,36,211,0,True
+UG,Uganda,16,16,0,0,4839,16,613835,12,31,193,0,True
+ZA,South Africa,3,3,0,0,1587,3,229373,48,48,24,0,True
+ZM,Zambia,8,8,0,0,3479,8,507110,19,10,106,0,True
+ZW,Zimbabwe,7,7,0,0,2415,7,351632,0,20,98,0,True

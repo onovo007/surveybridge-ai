@@ -26,7 +26,11 @@ class Settings(BaseModel):
         le=2000,
     )
     max_catalog_bytes: int = Field(default=5_000_000, ge=1000, le=20_000_000)
-    max_report_bytes: int = Field(default=20_000_000, ge=1000, le=100_000_000)
+    max_report_bytes: int = Field(
+        default_factory=lambda: int(os.getenv("SURVEYBRIDGE_MAX_REPORT_BYTES", "20000000")),
+        ge=1000,
+        le=100_000_000,
+    )
     max_batch_tasks: int = Field(
         default_factory=lambda: int(os.getenv("SURVEYBRIDGE_MAX_BATCH_TASKS", "200")), ge=1, le=5000
     )

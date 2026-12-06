@@ -2,6 +2,8 @@
 
 Requires Python 3.11 or later, internet for initial dependency installation/live retrieval, and local disk space for research archives. No DHS, OpenAI or Anthropic credential is needed by SurveyBridge. Your agent host may have its own account requirements.
 
+For the development report-table candidate tools, install this checkout with `python -m pip install -e '.[dev,reports,analysis,tables]'` and follow [table verification guidance](REPORT_TABLE_REVIEW.md). The tools retain private local PDF sources and unaccepted candidate cells separately from API projects. They do not certify scientific interpretation or comprehensive table coverage.
+
 ## Public beta
 
 For the SSA/publication development branch, follow [the extension guide](SSA_PUBLICATIONS_GUIDE.md) and install `.[reports,analysis,dev]` from that branch. Publication and regional-run tools are additive; the beta installation commands below remain valid for v0.1.0-beta.1.

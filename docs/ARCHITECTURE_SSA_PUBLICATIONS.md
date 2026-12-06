@@ -1,5 +1,7 @@
 # SSA and publication discovery architecture — unreleased extension
 
+The 6 December development addition is documented in [report-table extraction and verification](REPORT_TABLE_REVIEW.md). It adds two opt-in table-candidate tools and a separate private source/artifact namespace. These do not change the metadata tool or accept report candidates into API projects. The original metadata-only release scope below remains historical context.
+
 This document extends the original ARCHITECTURE.md without replacing it. The supplied SSA specification and latest-report addendum are references authorized by the user's implementation request. Existing seven tools, project snapshots and validated four-country outputs remain supported.
 
 Add a versioned UN M49 SSA reference and exact ISO3-to-DHS matching, regional catalog discovery, a publication metadata adapter, report verification, resumable explicit-indicator extraction and an additive research bundle. Discovery joins current survey records and public official publication metadata before requesting estimates. Publication-only candidates remain visible even if survey/API indexing lags.

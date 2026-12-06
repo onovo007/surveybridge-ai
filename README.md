@@ -6,7 +6,9 @@ The `feat/ssa-coverage` development branch adds UN M49 SSA coverage, publication
 
 Read the [concept note with verified CI results](docs/SurveyBridge_AI_Concept_Note_CI_Verified_2026-11-02.docx) for goals, architecture, use cases and the proposed adoption plan, and the [scientific release review](docs/SCIENTIFIC_RELEASE_REVIEW.md) for the verified scope and comparison restrictions. The earlier concept note is preserved alongside this revision.
 
-Discover official country, survey and indicator metadata; retrieve public aggregated DHS estimates; flag comparison risks; export auditable CSV, JSON, Excel and executable notebooks. The released beta exposes seven MCP tools; the SSA/publication development extension exposes eleven through the official Python MCP SDK. No AI API key is required by this package.
+Discover official country, survey and indicator metadata; retrieve public aggregated DHS estimates; flag comparison risks; export auditable CSV, JSON, Excel and executable notebooks. The released beta exposes seven MCP tools; this development checkout exposes thirteen through the official Python MCP SDK, including two optional report-table candidate tools. No AI API key is required by this package.
+
+The [report-table review workflow](docs/REPORT_TABLE_REVIEW.md) indexes every PDF page and extracts source-located candidates with technical parser checks. Install the `tables` extra to use it. Candidates require visual and scientific review before use as estimates; successful parsing is not a claim that every country, survey round or domain is verified.
 
 Status: **tested beta**, distributed through [GitHub](https://github.com/onovo007/surveybridge-ai). See [the build report](docs/BUILD_REPORT.md) for executed checks and remaining release gates. A 14-day sprint is a development target; external beta testing and cross-platform validation are not assumed complete.
 

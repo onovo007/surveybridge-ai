@@ -422,7 +422,11 @@ def test_additive_tools_real_stdio_offline(regional_service):
         ):
             await session.initialize()
             tools = {t.name for t in (await session.list_tools()).tools}
-            assert len(tools) == 11
+            assert len(tools) == 13
+            assert {
+                "surveybridge_index_report_tables",
+                "surveybridge_extract_report_tables",
+            } <= tools
             for name, arguments in [
                 ("surveybridge_list_countries", {"region": "ssa"}),
                 ("surveybridge_list_publications", {"country_ids": ["NG"]}),

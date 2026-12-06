@@ -180,5 +180,30 @@ def surveybridge_export_regional_project(run_id: str, output_dir: str) -> Result
     return invoke("export_regional_project", run_id=run_id, output_dir=output_dir)
 
 
+@mcp.tool()
+def surveybridge_index_report_tables(report_url: str, refresh: bool = False) -> Result:
+    """Index all PDF pages for table candidates using the tables extra. Keyword hints are not verified domain coverage. Private source PDFs stay local."""
+    return invoke("index_report_tables", report_url=report_url, refresh=refresh)
+
+
+@mcp.tool()
+def surveybridge_extract_report_tables(
+    report_url: str,
+    first_page: int = 1,
+    page_count: int = 1,
+    strategy: str = "lines",
+    refresh: bool = False,
+) -> Result:
+    """Extract candidate table cells from 1–5 explicit PDF pages. Two-parser text agreement does not validate headers, units, denominators or comparability. Never returns accepted API observations. Full cells persist locally; response bounded to 200."""
+    return invoke(
+        "extract_report_tables",
+        report_url=report_url,
+        first_page=first_page,
+        page_count=page_count,
+        strategy=strategy,
+        refresh=refresh,
+    )
+
+
 if __name__ == "__main__":
     main()

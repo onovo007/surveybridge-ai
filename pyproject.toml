@@ -14,8 +14,9 @@ dependencies = ["httpx>=0.28,<0.29", "pydantic>=2.12,<3", "pandas>=2.2,<4", "ope
 
 [project.optional-dependencies]
 reports = ["pypdf>=5,<7"]
+tables = ["pdfplumber>=0.11,<0.12", "pypdfium2>=4.30,<6"]
 analysis = ["matplotlib>=3.9,<4"]
-dev = ["pytest>=8,<10", "ruff>=0.14,<1", "build>=1.2,<2", "nbclient>=0.10,<1", "ipykernel>=6,<8", "pyyaml>=6,<7"]
+dev = ["pytest>=8,<10", "ruff>=0.14,<1", "build>=1.2,<2", "nbclient>=0.10,<1", "ipykernel>=6,<8", "pyyaml>=6,<7", "reportlab>=4,<5", "pdfplumber>=0.11,<0.12", "pypdfium2>=4.30,<6"]
 
 [project.scripts]
 surveybridge = "surveybridge.cli:app"

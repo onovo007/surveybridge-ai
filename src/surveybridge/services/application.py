@@ -40,6 +40,26 @@ class ResearchService:
         finally:
             discovery.web.close()
 
+    def index_report_tables(self, report_url, refresh=False):
+        from surveybridge.services.report_tables import ReportTableService
+
+        service = ReportTableService(self.settings)
+        try:
+            return service.index(report_url, refresh)
+        finally:
+            service.close()
+
+    def extract_report_tables(
+        self, report_url, first_page=1, page_count=1, strategy="lines", refresh=False
+    ):
+        from surveybridge.services.report_tables import ReportTableService
+
+        service = ReportTableService(self.settings)
+        try:
+            return service.extract(report_url, first_page, page_count, strategy, refresh)
+        finally:
+            service.close()
+
     def run_regional_project(self, **kwargs):
         from surveybridge.services.regional import RegionalService
 
